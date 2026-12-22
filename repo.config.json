@@ -5,6 +5,35 @@
   "title": "Awesome SEO Tools",
   "emoji": "📈",
   "tagline": "AI-first curated directory of technical SEO, GEO/AI search (llms.txt), rank tracking, and web analytics tools — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
+  "consumer_tagline": "Live-verified directory of open-source SEO, GEO/AI-search (llms.txt), analytics & technical audit tools — dead-link-free, searchable UI & RSS.",
+  "flagship": false,
+  "starter_picks": [
+    {
+      "slug": "google-lighthouse",
+      "why": "Standard automated audit tool for CWV, SEO, accessibility & performance"
+    },
+    {
+      "slug": "umami",
+      "why": "Fast, privacy-first open-source web analytics alternative to GA4"
+    },
+    {
+      "slug": "open-seo",
+      "why": "Open-source alternative to Semrush & Ahrefs workflows"
+    },
+    {
+      "slug": "claude-seo",
+      "why": "Comprehensive Claude Code skill suite for technical & content SEO"
+    },
+    {
+      "slug": "geo-seo-claude",
+      "why": "GEO-first AI search optimization skill for citations & llms.txt"
+    },
+    {
+      "slug": "marketingskills",
+      "why": "Practical CRO, copywriting, analytics & SEO skills for AI agents"
+    }
+  ],
+  "remote_mcp_url": "https://awesome-directory-mcp.aipexassistant.workers.dev/mcp",
   "description": "AI-first curated directory of technical SEO, GEO/AI search (llms.txt), rank tracking, and web analytics tools — AI agents are first-class citizens with automated CI quality checks & ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
   "short_focus": "Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools",
   "max_inactive_days": 180,

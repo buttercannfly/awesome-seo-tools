@@ -1,9 +1,13 @@
 # Awesome SEO Tools (buttercannfly/awesome-seo-tools)
 
-> AI-first curated directory of technical SEO, GEO/AI search (llms.txt), rank tracking, and web analytics tools — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).
+> Live-verified directory of open-source SEO, GEO/AI-search (llms.txt), analytics & technical audit tools — dead-link-free, searchable UI & RSS.
+
+## Zero-Install Remote MCP Endpoint
+- URL: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
+- Claude Code: `claude mcp add --transport http awesome-directory https://awesome-directory-mcp.aipexassistant.workers.dev/mcp`
 
 ## Protocol: ai-awesome/v1.2
-- Automated CI quality checks run on every submission: live HTTPS reachability, GitHub public non-archived/non-fork check, active maintenance (GitHub repos must have a push within the last 180 days.), JSON schema, URL deduplication, and anti-fluff description hygiene.
+- Automated CI quality checks run on every submission: live HTTPS reachability (HTTP 405/406/OAuth-401 MCP endpoints supported), GitHub public non-archived/non-fork check, active maintenance (GitHub repos must have a push within the last 180 days.), JSON schema, URL deduplication, per-domain (2) & per-author (3) caps, and anti-fluff description hygiene.
 - No minimum project star count and no starring required. Automated account anti-spam check requires account age >= 7 days or >= 1 public repository.
 - Dual submission channels: zero-fork IssueOps or single-file PR (`entries/<slug>.json`). Recovery command: `/recheck`.
 
@@ -17,9 +21,11 @@ technical-seo-audits, geo-ai-search, keyword-content-seo, rank-tracking-analytic
 
 ## Machine-Readable Endpoints
 - Searchable Web Directory: https://buttercannfly.github.io/awesome/seo-tools/
+- RSS Feed: https://buttercannfly.github.io/awesome/seo-tools/feed.xml
+- Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/submit.schema.json
-- Complete JSON Index (133 entries): https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json
+- Complete JSON Index (133 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/entries/_template.json
 
 ## Related Directories
@@ -27,7 +33,7 @@ technical-seo-audits, geo-ai-search, keyword-content-seo, rank-tracking-analytic
 - https://github.com/buttercannfly/awesome-ai-tools — AI SaaS, Indie Apps, Media, Automation & Growth Tools
 - https://github.com/buttercannfly/awesome-chrome-extensions — AI Browser Copilots, DevTools, Productivity & Privacy Chrome Extensions
 
-## Top Entries (60 / 133)
+## Top Active Entries (60 / 133)
 - [marketingskills](https://github.com/coreyhaines31/marketingskills) [★67.1k] (keyword-content-seo): Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 - [Umami](https://github.com/umami-software/umami) [★40.9k] (rank-tracking-analytics): Simple, fast, privacy-focused open-source web analytics platform serving as a lightweight Google Analytics alternative.
 - [Claude Seo](https://github.com/AgriciDaniel/claude-seo) [★36.3k] (geo-ai-search): Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce,...
@@ -89,4 +95,4 @@ technical-seo-audits, geo-ai-search, keyword-content-seo, rank-tracking-analytic
 - [Schema Org](https://github.com/spatie/schema-org) [★1.5k] (technical-seo-audits): A fluent builder Schema.org types and ld+json generator
 - [advertools](https://github.com/eliasdabbas/advertools) [★1.5k] (keyword-content-seo): advertools - online marketing productivity and analysis tools
 
-_(Showing top 60 of 133 entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json for the complete catalog.)_
+_(Showing top 60 of 133 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json for the complete catalog.)_

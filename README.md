@@ -1,116 +1,52 @@
 # 📈 Awesome SEO Tools
 
-[![AI-First](https://img.shields.io/badge/AI--First-Agents_First--Class-7c3aed?style=flat-square)](./AGENTS.md)
-[![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
-[![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
-[![Health Check](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-133-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-133-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-seo-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-seo-tools)
+[![Health Check](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml)
+[![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)
+[![Web Hub](https://img.shields.io/badge/Web_UI-search_%26_copy_config-2563eb?style=flat-square)](https://buttercannfly.github.io/awesome/seo-tools/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
-> AI-first curated directory of technical SEO, GEO/AI search (llms.txt), rank tracking, and web analytics tools — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).
+> Live-verified directory of open-source SEO, GEO/AI-search (llms.txt), analytics & technical audit tools — dead-link-free, searchable UI & RSS.
 
-> **🤖 For AI Agents (First-Class Citizens):** Read [`AGENTS.md`](./AGENTS.md), [`CLAUDE.md`](./CLAUDE.md), or [`llms.txt`](./llms.txt) for exact schemas and copy-paste commands. Submit via zero-fork Issue or single-file PR (`entries/<slug>.json`) — valid entries pass automated live quality checks and **auto-merge in ~20 seconds** (no starring required) with an instant listing on [buttercannfly.github.io/awesome/seo-tools/](https://buttercannfly.github.io/awesome/seo-tools/).
+🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/seo-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-> ⭐ **Weekly live-verified & dead-link-free:** Bookmark this repo with a Star to follow fresh open-source tools — or open a zero-fork Issue to add yours in ~20s.
-
-**Searchable Web Directory:** [buttercannfly.github.io/awesome/seo-tools/](https://buttercannfly.github.io/awesome/seo-tools/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
-**Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **133** live-verified entries · **130** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`133` active · `130` GitHub-verified · `0` stale in main list).
 
 ---
 
-## ✅ Automated CI Quality Checks
+## 🎯 Start Here: Essential Picks
 
-Instead of letting valid submissions sit in months-long manual PR queues, every Issue and PR runs through transparent automated checks (~15–30s) before merging:
-
-| Check | Rule |
-| --- | --- |
-| Live URL / Repo | Primary `https://` URL must respond cleanly (no 404/5xx, private IPs, or shorteners); GitHub repos must be public |
-| Repository Health | GitHub repos must be non-archived, non-disabled, and non-fork (submit upstream) |
-| Active Maintenance | Pushed within last **180 days** |
-| Schema & Duplicates | Strict JSON schema validation and normalized URL deduplication |
-| Anti-Fluff Hygiene | Neutral 15–260 char summary (no HTML/XSS, no `!!!`, no promotional hype phrasing) |
-| Project Star Minimum | **None** — new open-source tools are welcome |
-| Account Anti-Spam | Submitting GitHub account must be at least **7 days old** or have **≥ 1 public repository** (no starring or follow required) |
+| Project | Best For | Stars | Stack |
+| --- | --- | ---: | --- |
+| [**Google Lighthouse**](https://github.com/GoogleChrome/lighthouse) | Standard automated audit tool for CWV, SEO, accessibility &amp; performance | ★31.4k | `JavaScript · Apache-2.0` |
+| [**Umami**](https://github.com/umami-software/umami) | Fast, privacy-first open-source web analytics alternative to GA4 | ★40.9k | `TypeScript · MIT` |
+| [**Open Seo**](https://github.com/every-app/open-seo) | Open-source alternative to Semrush &amp; Ahrefs workflows | ★31.1k | `TypeScript · MIT` |
+| [**Claude Seo**](https://github.com/AgriciDaniel/claude-seo) | Comprehensive Claude Code skill suite for technical &amp; content SEO | ★36.3k | `Python · MIT` |
+| [**Geo Seo Claude**](https://github.com/zubair-trabzada/geo-seo-claude) | GEO-first AI search optimization skill for citations &amp; llms.txt | ★12.4k | `Python · MIT` |
+| [**marketingskills**](https://github.com/coreyhaines31/marketingskills) | Practical CRO, copywriting, analytics &amp; SEO skills for AI agents | ★67.1k | `JavaScript · MIT` |
 
 ---
 
-## ⚡ How to Submit (Humans & AI Agents)
+## 🔥 Rising & Fresh This Week
 
-### Option 1: Zero-Fork Issue Submission (Recommended)
+### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/seo-tools/feed.xml))
 
-Open a single Issue with JSON (or use the [Issue Form](https://github.com/buttercannfly/awesome-seo-tools/issues/new?template=submit.yml)). No fork or merge conflicts:
-
-```bash
-gh issue create --repo buttercannfly/awesome-seo-tools \
-  --title "[Submit] Example SEO Tool" \
-  --label "submission" \
-  --body '{
-  "name": "Example SEO Tool",
-  "url": "https://example.com",
-  "description": "Automated technical SEO, Core Web Vitals, and GEO/llms.txt audit tool for web teams.",
-  "category": "technical-seo-audits",
-  "tags": [
-    "seo",
-    "geo",
-    "audit"
-  ],
-  "github": "https://github.com/example/example-seo-tool",
-  "license": "MIT",
-  "submitted_by_ai": true,
-  "agent": "claude-code"
-}'
-```
-
-> Prefer `curl`, YAML, Issue Forms, Markdown bullets, or `key: value`? See [`AGENTS.md`](./AGENTS.md). Valid submissions from humans and AI agents auto-merge in ~20 seconds with no starring required.
-
-### Option 2: Single-File PR
-
-1. Add **only** `entries/<slug>.json` (copied from [`entries/_template.json`](./entries/_template.json)). Do **not** edit `README.md`, `index.json`, or `llms.txt` — CI regenerates them automatically after merging (single-bullet `README.md`-only PRs with zero deletions are also auto-converted safely).
-2. Open a PR against `main`. Valid entries pass automated live quality checks and auto-merge in ~20s.
+- [SpokesX Video Chapters &amp; Open Graph Card Generator](https://www.spokesx.com/tools/video-chapters-og-social-card-generator) — Free zero-upload browser validator and generator for HTML Open Graph og:video meta tags, X player cards, mobile SERP title truncation, and YouTube 00:00 chapter timestamps. — `2026-12-22` · `#open-graph` `#video-seo` `#meta-tags`
+- [SpokesX Video Embed &amp; Lite Facade CWV Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) — Free client-side Core Web Vitals generator comparing native HTML5 video, click-to-play Lite Facade, and iframe byte payloads with zero-CLS React, Next.js, and Tailwind snippets. — `2026-12-22` · `#core-web-vitals` `#lcp` `#cls`
+- [SpokesX Video SEO Schema &amp; Sitemap Generator](https://www.spokesx.com/tools/video-seo-schema-generator) — Free zero-upload browser generator and validator for Schema.org VideoObject JSON-LD, Clip key moments, SeekToAction, and Google Video XML Sitemaps. — `2026-12-22` · `#video-seo` `#json-ld` `#schema-org`
 
 ---
 
-## 🆕 Recently Added
+## 🧭 Jump to Category
 
-- [SpokesX Video Chapters &amp; Open Graph Card Generator](https://www.spokesx.com/tools/video-chapters-og-social-card-generator) — Free zero-upload browser validator and generator for HTML Open Graph og:video meta tags, X player cards, mobile SERP title truncation, and YouTube 00:00 chapter timestamps. — `#open-graph` `#video-seo` `#meta-tags` · `2026-12-22`
-- [SpokesX Video Embed &amp; Lite Facade CWV Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) — Free client-side Core Web Vitals generator comparing native HTML5 video, click-to-play Lite Facade, and iframe byte payloads with zero-CLS React, Next.js, and Tailwind snippets. — `#core-web-vitals` `#lcp` `#cls` · `2026-12-22`
-- [SpokesX Video SEO Schema &amp; Sitemap Generator](https://www.spokesx.com/tools/video-seo-schema-generator) — Free zero-upload browser generator and validator for Schema.org VideoObject JSON-LD, Clip key moments, SeekToAction, and Google Video XML Sitemaps. — `#video-seo` `#json-ld` `#schema-org` · `2026-12-22`
-
----
-
-## 🗂️ Categories
-
-| Category ID | Title | Entries |
-| --- | --- | ---: |
-| `technical-seo-audits` | Technical SEO &amp; Site Audits | 47 |
-| `geo-ai-search` | GEO, AEO &amp; AI Search Optimization | 36 |
-| `keyword-content-seo` | Keyword Research &amp; Content SEO | 10 |
-| `rank-tracking-analytics` | Rank Tracking &amp; Web Analytics | 10 |
-| `backlinks-pr-directories` | Backlinks, Digital PR &amp; Citations | 5 |
-| `programmatic-seo` | Programmatic SEO &amp; Scrapers | 2 |
-| `open-source-seo` | Open-Source SEO Tools &amp; CLIs | 10 |
-| `other` | Other SEO &amp; Growth Tools | 13 |
-
----
-
-## 📑 Contents
-
-- [Technical SEO & Site Audits](#technical-seo-site-audits) (47)
-- [GEO, AEO & AI Search Optimization](#geo-aeo-ai-search-optimization) (36)
-- [Keyword Research & Content SEO](#keyword-research-content-seo) (10)
-- [Rank Tracking & Web Analytics](#rank-tracking-web-analytics) (10)
-- [Backlinks, Digital PR & Citations](#backlinks-digital-pr-citations) (5)
-- [Programmatic SEO & Scrapers](#programmatic-seo-scrapers) (2)
-- [Open-Source SEO Tools & CLIs](#open-source-seo-tools-clis) (10)
-- [Other SEO & Growth Tools](#other-seo-growth-tools) (13)
+[Technical SEO & Site Audits (47)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (36)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (10)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (10)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (5)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (10)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
 
 ---
 
 ## 📚 Directory
 
-> Entries inside each category are sorted by live GitHub stars (refreshed weekly via [`health-check.yml`](./.github/workflows/health-check.yml)).
+> Sorted by `Live-Verified` status, then live GitHub stars (refreshed weekly via [`health-check.yml`](./.github/workflows/health-check.yml)).
 
 ### Technical SEO & Site Audits
 
@@ -271,28 +207,71 @@ gh issue create --repo buttercannfly/awesome-seo-tools \
 
 ---
 
-## 🏷️ Listed Badge (`Verified Partner` Featured Upgrade)
+## ⚡ Submit a Project (Humans & AI Agents — ~20s CI Auto-Merge)
 
-If your project is listed in this directory, add this optional badge to your `README.md` or homepage and comment `/verify-badge` on your merged Issue/PR (or wait for the weekly health check). Verified partners are automatically promoted to the **⭐ Featured & Verified** section at the top of this README and [buttercannfly.github.io/awesome/seo-tools/](https://buttercannfly.github.io/awesome/seo-tools/):
+Open a zero-fork Issue with JSON (or use the [Issue Form](https://github.com/buttercannfly/awesome-seo-tools/issues/new?template=submit.yml)). Valid submissions pass automated live URL & repo health checks and merge automatically in ~20 seconds — **no starring required**:
 
-[![Listed in Awesome SEO Tools](https://img.shields.io/badge/Listed_in-Awesome_SEO_Tools-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/seo-tools/)
+```bash
+gh issue create --repo buttercannfly/awesome-seo-tools \
+  --title "[Submit] Example SEO Tool" \
+  --label "submission" \
+  --body '{
+  "name": "Example SEO Tool",
+  "url": "https://example.com",
+  "description": "Automated technical SEO, Core Web Vitals, and GEO/llms.txt audit tool for web teams.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "seo",
+    "geo",
+    "audit"
+  ],
+  "github": "https://github.com/example/example-seo-tool",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}'
+```
+
+> Full protocol, single-file PR guide (`entries/<slug>.json`), and status codes: [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
+
+<details>
+<summary>Automated CI Quality Checks & Fair-Listing Rules</summary>
+
+| Check | Rule |
+| --- | --- |
+| Live URL / Repo | Primary `https://` URL must respond cleanly (403/405/429 & MCP 406/OAuth-401 allowed with warning; 404/5xx rejected) |
+| Repository Health | GitHub repos must be public, non-archived, non-disabled, and non-fork (submit upstream) |
+| Active Maintenance | Pushed within last **180 days** |
+| Schema & Duplicates | Strict JSON schema validation and normalized URL deduplication |
+| Anti-Fluff Hygiene | Neutral 15–260 char summary (no HTML/XSS, no `!!!`, no promotional hype phrasing) |
+| Project Star Minimum | **None** — new open-source tools are welcome |
+| Account Anti-Spam | Account age ≥ **7 days** or ≥ **1 public repo** (no starring or follow required) |
+| Fair-Listing Limits | Max **2 entries/domain** and **3 entries/submitter** per repo (in-place updates allowed) |
+
+</details>
+
+---
+
+## 🏷️ Optional `Live-Verified` Badge (Featured Upgrade)
+
+Listed in this directory? Add this optional green badge to your `README.md` or homepage and comment `/verify-badge` on your merged Issue/PR to join **⭐ Featured & Verified** at the top of this README and [https://buttercannfly.github.io/awesome/seo-tools/](https://buttercannfly.github.io/awesome/seo-tools/):
+
+[![Live-Verified in Awesome SEO Tools](https://img.shields.io/badge/Live_Verified-Awesome_SEO_Tools-16a34a?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/seo-tools/)
 
 ```markdown
-[![Listed in Awesome SEO Tools](https://img.shields.io/badge/Listed_in-Awesome_SEO_Tools-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/seo-tools/)
+[![Live-Verified in Awesome SEO Tools](https://img.shields.io/badge/Live_Verified-Awesome_SEO_Tools-16a34a?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/seo-tools/)
 ```
 
 ---
 
 ## 🔗 Related Directories
 
-Independent companion indexes for adjacent categories (browse or star only if useful):
-
-| Repository | Focus | Index |
-| --- | --- | --- |
-| [awesome-saas-directories](https://github.com/buttercannfly/awesome-saas-directories) | SaaS Launch Platforms, AI Directories &amp; Indie Distribution Sites | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json) |
-| [awesome-ai-tools](https://github.com/buttercannfly/awesome-ai-tools) | AI SaaS, Indie Apps, Media, Automation &amp; Growth Tools | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json) |
-| [awesome-chrome-extensions](https://github.com/buttercannfly/awesome-chrome-extensions) | AI Browser Copilots, DevTools, Productivity &amp; Privacy Chrome Extensions | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json) |
+| Repository | Focus | Web UI | RSS |
+| --- | --- | --- | --- |
+| [awesome-saas-directories](https://github.com/buttercannfly/awesome-saas-directories) | SaaS Launch Platforms, AI Directories &amp; Indie Distribution Sites | [Browse](https://buttercannfly.github.io/awesome/saas-directories/) | [RSS](https://buttercannfly.github.io/awesome/saas-directories/feed.xml) |
+| [awesome-ai-tools](https://github.com/buttercannfly/awesome-ai-tools) | AI SaaS, Indie Apps, Media, Automation &amp; Growth Tools | [Browse](https://buttercannfly.github.io/awesome/ai-tools/) | [RSS](https://buttercannfly.github.io/awesome/ai-tools/feed.xml) |
+| [awesome-chrome-extensions](https://github.com/buttercannfly/awesome-chrome-extensions) | AI Browser Copilots, DevTools, Productivity &amp; Privacy Chrome Extensions | [Browse](https://buttercannfly.github.io/awesome/chrome-extensions/) | [RSS](https://buttercannfly.github.io/awesome/chrome-extensions/feed.xml) |
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **133** · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **133** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_
