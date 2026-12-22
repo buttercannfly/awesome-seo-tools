@@ -79,7 +79,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
     }
   ],
-  "entry_count": 132,
+  "entry_count": 133,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -2813,6 +2813,23 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "spokesx-video-chapters-og-social-card-generator",
+      "name": "SpokesX Video Chapters & Open Graph Card Generator",
+      "url": "https://www.spokesx.com/tools/video-chapters-og-social-card-generator",
+      "description": "Free zero-upload browser validator and generator for HTML Open Graph og:video meta tags, X player cards, mobile SERP title truncation, and YouTube 00:00 chapter timestamps.",
+      "category": "keyword-content-seo",
+      "tags": [
+        "open-graph",
+        "video-seo",
+        "meta-tags",
+        "youtube-seo"
+      ],
+      "submitted_by": "LanternW",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-22"
     },
     {
       "slug": "spokesx-video-embed-facade-cwv-generator",
