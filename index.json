@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
     }
   ],
-  "entry_count": 134,
+  "entry_count": 135,
   "updated_at": "2026-12-23",
   "entries": [
     {
@@ -2845,6 +2845,23 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "ai-visibility-tracker",
+      "name": "AI Visibility Tracker",
+      "url": "https://ai-visibility.richexplorer.com/",
+      "description": "Desktop app for Mac and Windows that measures brand mentions and citations in ChatGPT, Claude, Gemini, Perplexity and Grok through provider APIs with your own keys, with a daily scoreboard and PDF or CSV reports.",
+      "category": "geo-ai-search",
+      "tags": [
+        "aeo",
+        "geo",
+        "ai-search",
+        "desktop"
+      ],
+      "affiliation": true,
+      "submitted_by": "richexplorer",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-23"
     },
     {
       "slug": "indexa",

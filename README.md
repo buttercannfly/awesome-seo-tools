@@ -1,6 +1,6 @@
 # 📈 Awesome SEO Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-134-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-135-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-seo-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-seo-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/seo-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`134` active · `130` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`135` active · `130` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -32,6 +32,7 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/seo-tools/feed.xml))
 
+- [AI Visibility Tracker](https://ai-visibility.richexplorer.com/) — Desktop app for Mac and Windows that measures brand mentions and citations in ChatGPT, Claude, Gemini, Perplexity and Grok through provider APIs with your own keys, with a daily scoreboard and PDF or CSV reports. — `2026-12-23` · `#aeo` `#geo` `#ai-search`
 - [Indexa](https://indexa.richexplorer.com/) — Desktop app for Mac and Windows that checks a sitemap daily and submits new and changed URLs to IndexNow engines such as Bing, Yandex, Naver and Seznam, and to Google's Indexing API for eligible job and livestream pages. — `2026-12-23` · `#indexnow` `#indexing` `#sitemap`
 - [SpokesX Video Chapters &amp; Open Graph Card Generator](https://www.spokesx.com/tools/video-chapters-og-social-card-generator) — Free zero-upload browser validator and generator for HTML Open Graph og:video meta tags, X player cards, mobile SERP title truncation, and YouTube 00:00 chapter timestamps. — `2026-12-22` · `#open-graph` `#video-seo` `#meta-tags`
 - [SpokesX Video Embed &amp; Lite Facade CWV Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) — Free client-side Core Web Vitals generator comparing native HTML5 video, click-to-play Lite Facade, and iframe byte payloads with zero-CLS React, Next.js, and Tailwind snippets. — `2026-12-22` · `#core-web-vitals` `#lcp` `#cls`
@@ -41,7 +42,7 @@
 
 ## 🧭 Jump to Category
 
-[Technical SEO & Site Audits (48)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (36)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (10)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (10)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (5)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (10)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
+[Technical SEO & Site Audits (48)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (37)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (10)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (10)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (5)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (10)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
 
 ---
 
@@ -138,6 +139,7 @@
 - [crawlseo](https://github.com/crawlseo/crawlseo) — Open-source, self-hosted SEO dashboard. Search Console and Bing, site crawler and audit, Core Web Vitals, alerts and a read-only MCP server for Claude. Multiple sites, MIT. — `★746` · `TypeScript` · `MIT` · `#backlinks` `#bing-webmaster-tools` `#core-web-vitals`
 - [Seo Promt Master](https://github.com/umutxyp/Seo-Promt-Master) — Open-source SEO &amp; GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini &amp; Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps,... — `★609` · `JavaScript` · `MIT` · `#ai-agents` `#ai-crawlers` `#ai-search`
 - [beyondseo](https://github.com/beyondtahir/beyondseo) — Your AI SEO house. Audit your website, write useful content, compare competitors and plan backlinks inside your AI assistant. Free and open source. — `★296` · `Python` · `MIT` · `#aeo` `#agent-skills` `#ai-agents`
+- [AI Visibility Tracker](https://ai-visibility.richexplorer.com/) — Desktop app for Mac and Windows that measures brand mentions and citations in ChatGPT, Claude, Gemini, Perplexity and Grok through provider APIs with your own keys, with a daily scoreboard and PDF or CSV reports. — `#aeo` `#geo` `#ai-search`
 
 ### Keyword Research & Content SEO
 
@@ -276,4 +278,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **134** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-23_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **135** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-23_
