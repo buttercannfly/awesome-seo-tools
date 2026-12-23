@@ -1,6 +1,6 @@
 # 📈 Awesome SEO Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-133-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-134-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-seo-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-seo-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/seo-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`133` active · `130` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`134` active · `130` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -32,6 +32,7 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/seo-tools/feed.xml))
 
+- [Indexa](https://indexa.richexplorer.com/) — Desktop app for Mac and Windows that checks a sitemap daily and submits new and changed URLs to IndexNow engines such as Bing, Yandex, Naver and Seznam, and to Google's Indexing API for eligible job and livestream pages. — `2026-12-23` · `#indexnow` `#indexing` `#sitemap`
 - [SpokesX Video Chapters &amp; Open Graph Card Generator](https://www.spokesx.com/tools/video-chapters-og-social-card-generator) — Free zero-upload browser validator and generator for HTML Open Graph og:video meta tags, X player cards, mobile SERP title truncation, and YouTube 00:00 chapter timestamps. — `2026-12-22` · `#open-graph` `#video-seo` `#meta-tags`
 - [SpokesX Video Embed &amp; Lite Facade CWV Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) — Free client-side Core Web Vitals generator comparing native HTML5 video, click-to-play Lite Facade, and iframe byte payloads with zero-CLS React, Next.js, and Tailwind snippets. — `2026-12-22` · `#core-web-vitals` `#lcp` `#cls`
 - [SpokesX Video SEO Schema &amp; Sitemap Generator](https://www.spokesx.com/tools/video-seo-schema-generator) — Free zero-upload browser generator and validator for Schema.org VideoObject JSON-LD, Clip key moments, SeekToAction, and Google Video XML Sitemaps. — `2026-12-22` · `#video-seo` `#json-ld` `#schema-org`
@@ -40,7 +41,7 @@
 
 ## 🧭 Jump to Category
 
-[Technical SEO & Site Audits (47)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (36)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (10)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (10)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (5)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (10)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
+[Technical SEO & Site Audits (48)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (36)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (10)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (10)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (5)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (10)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
 
 ---
 
@@ -95,6 +96,7 @@
 - [Page Speed.Dev](https://github.com/danielroe/page-speed.dev) — See and share Core Web Vitals and PageSpeed Insights results simply and easily. — `★473` · `Vue` · `MIT` · `#core-web-vitals` `#pagespeed` `#performance`
 - [7deer Skills](https://github.com/kennyzir/7deer_skills) — Composable, auditable Agent Skills for building Roblox game sites—from opportunity and keyword research to content, SEO, updates, and backlinks. — `★350` · `Python` · `MIT` · `#agent-skills` `#ai-agents` `#backlinks`
 - [Seo Skills](https://github.com/Ryze-AI-Adgent/seo-skills) — Claude skills for Google Search Console audits, traffic drops, indexing, and keyword research, with optional Ryze AI access. — `★282` · `Python` · `MIT`
+- [Indexa](https://indexa.richexplorer.com/) — Desktop app for Mac and Windows that checks a sitemap daily and submits new and changed URLs to IndexNow engines such as Bing, Yandex, Naver and Seznam, and to Google's Indexing API for eligible job and livestream pages. — `#indexnow` `#indexing` `#sitemap`
 - [SpokesX Video Embed &amp; Lite Facade CWV Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) — Free client-side Core Web Vitals generator comparing native HTML5 video, click-to-play Lite Facade, and iframe byte payloads with zero-CLS React, Next.js, and Tailwind snippets. — `#core-web-vitals` `#lcp` `#cls`
 - [SpokesX Video SEO Schema &amp; Sitemap Generator](https://www.spokesx.com/tools/video-seo-schema-generator) — Free zero-upload browser generator and validator for Schema.org VideoObject JSON-LD, Clip key moments, SeekToAction, and Google Video XML Sitemaps. — `#video-seo` `#json-ld` `#schema-org`
 
@@ -274,4 +276,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **133** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **134** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-23_

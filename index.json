@@ -111,8 +111,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
     }
   ],
-  "entry_count": 133,
-  "updated_at": "2026-12-22",
+  "entry_count": 134,
+  "updated_at": "2026-12-23",
   "entries": [
     {
       "slug": "marketingskills",
@@ -2845,6 +2845,23 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "indexa",
+      "name": "Indexa",
+      "url": "https://indexa.richexplorer.com/",
+      "description": "Desktop app for Mac and Windows that checks a sitemap daily and submits new and changed URLs to IndexNow engines such as Bing, Yandex, Naver and Seznam, and to Google's Indexing API for eligible job and livestream pages.",
+      "category": "technical-seo-audits",
+      "tags": [
+        "indexnow",
+        "indexing",
+        "sitemap",
+        "desktop"
+      ],
+      "affiliation": true,
+      "submitted_by": "richexplorer",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-23"
     },
     {
       "slug": "spokesx-video-chapters-og-social-card-generator",

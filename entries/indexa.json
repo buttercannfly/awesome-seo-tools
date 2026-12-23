@@ -3,6 +3,14 @@
   "url": "https://indexa.richexplorer.com/",
   "description": "Desktop app for Mac and Windows that checks a sitemap daily and submits new and changed URLs to IndexNow engines such as Bing, Yandex, Naver and Seznam, and to Google's Indexing API for eligible job and livestream pages.",
   "category": "technical-seo-audits",
-  "tags": ["indexnow", "indexing", "sitemap", "desktop"],
-  "affiliation": true
+  "tags": [
+    "indexnow",
+    "indexing",
+    "sitemap",
+    "desktop"
+  ],
+  "affiliation": true,
+  "submitted_by": "richexplorer",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-23"
 }
