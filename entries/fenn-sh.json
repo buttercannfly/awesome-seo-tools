@@ -1,0 +1,13 @@
+{
+  "name": "Fenn.sh",
+  "url": "https://fenn.sh/",
+  "description": "AI search visibility tool that audits how AI answer engines see a website, tracks prompts across AI assistants and suggests fixes, with changes queued for a person to approve.",
+  "category": "geo-ai-search",
+  "tags": [
+    "aeo",
+    "geo",
+    "ai-search",
+    "seo"
+  ],
+  "affiliation": true
+}
