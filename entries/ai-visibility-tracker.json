@@ -1,0 +1,13 @@
+{
+  "name": "AI Visibility Tracker",
+  "url": "https://ai-visibility.richexplorer.com/",
+  "description": "Desktop app for Mac and Windows that measures brand mentions and citations in ChatGPT, Claude, Gemini, Perplexity and Grok through provider APIs with your own keys, with a daily scoreboard and PDF or CSV reports.",
+  "category": "geo-ai-search",
+  "tags": [
+    "aeo",
+    "geo",
+    "ai-search",
+    "desktop"
+  ],
+  "affiliation": true
+}
