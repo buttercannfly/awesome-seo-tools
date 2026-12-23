@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
     }
   ],
-  "entry_count": 135,
+  "entry_count": 136,
   "updated_at": "2026-12-23",
   "entries": [
     {
@@ -2857,6 +2857,23 @@
         "geo",
         "ai-search",
         "desktop"
+      ],
+      "affiliation": true,
+      "submitted_by": "richexplorer",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-23"
+    },
+    {
+      "slug": "fenn-sh",
+      "name": "Fenn.sh",
+      "url": "https://fenn.sh/",
+      "description": "AI search visibility tool that audits how AI answer engines see a website, tracks prompts across AI assistants and suggests fixes, with changes queued for a person to approve.",
+      "category": "geo-ai-search",
+      "tags": [
+        "aeo",
+        "geo",
+        "ai-search",
+        "seo"
       ],
       "affiliation": true,
       "submitted_by": "richexplorer",
