@@ -111,8 +111,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
     }
   ],
-  "entry_count": 136,
-  "updated_at": "2026-12-23",
+  "entry_count": 137,
+  "updated_at": "2026-12-24",
   "entries": [
     {
       "slug": "marketingskills",
@@ -2949,6 +2949,25 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-22"
+    },
+    {
+      "slug": "staila-ai-visibility-checker",
+      "name": "Staila AI Visibility Checker",
+      "url": "https://staila.app/ai-visibility-checker?utm_source=github-buttercannfly&utm_medium=github&utm_campaign=staila",
+      "description": "Free check that asks ChatGPT, Gemini and Claude five buyer questions for a site's category and shows whether each names the brand and which companies it names instead. Asks for a work email.",
+      "category": "geo-ai-search",
+      "tags": [
+        "geo",
+        "aeo",
+        "ai-visibility",
+        "chatgpt",
+        "free"
+      ],
+      "affiliation": true,
+      "submitted_by": "oleger173",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-24"
     }
   ]
 }

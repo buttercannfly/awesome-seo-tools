@@ -1,6 +1,6 @@
 # 📈 Awesome SEO Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-136-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-137-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-seo-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-seo-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/seo-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`136` active · `130` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`137` active · `130` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -32,18 +32,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/seo-tools/feed.xml))
 
+- [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker?utm_source=github-buttercannfly&utm_medium=github&utm_campaign=staila) — Free check that asks ChatGPT, Gemini and Claude five buyer questions for a site's category and shows whether each names the brand and which companies it names instead. Asks for a work email. — `2026-12-24` · `#geo` `#aeo` `#ai-visibility`
 - [AI Visibility Tracker](https://ai-visibility.richexplorer.com/) — Desktop app for Mac and Windows that measures brand mentions and citations in ChatGPT, Claude, Gemini, Perplexity and Grok through provider APIs with your own keys, with a daily scoreboard and PDF or CSV reports. — `2026-12-23` · `#aeo` `#geo` `#ai-search`
 - [Fenn.sh](https://fenn.sh/) — AI search visibility tool that audits how AI answer engines see a website, tracks prompts across AI assistants and suggests fixes, with changes queued for a person to approve. — `2026-12-23` · `#aeo` `#geo` `#ai-search`
 - [Indexa](https://indexa.richexplorer.com/) — Desktop app for Mac and Windows that checks a sitemap daily and submits new and changed URLs to IndexNow engines such as Bing, Yandex, Naver and Seznam, and to Google's Indexing API for eligible job and livestream pages. — `2026-12-23` · `#indexnow` `#indexing` `#sitemap`
 - [SpokesX Video Chapters &amp; Open Graph Card Generator](https://www.spokesx.com/tools/video-chapters-og-social-card-generator) — Free zero-upload browser validator and generator for HTML Open Graph og:video meta tags, X player cards, mobile SERP title truncation, and YouTube 00:00 chapter timestamps. — `2026-12-22` · `#open-graph` `#video-seo` `#meta-tags`
 - [SpokesX Video Embed &amp; Lite Facade CWV Generator](https://www.spokesx.com/tools/video-embed-facade-cwv-generator) — Free client-side Core Web Vitals generator comparing native HTML5 video, click-to-play Lite Facade, and iframe byte payloads with zero-CLS React, Next.js, and Tailwind snippets. — `2026-12-22` · `#core-web-vitals` `#lcp` `#cls`
-- [SpokesX Video SEO Schema &amp; Sitemap Generator](https://www.spokesx.com/tools/video-seo-schema-generator) — Free zero-upload browser generator and validator for Schema.org VideoObject JSON-LD, Clip key moments, SeekToAction, and Google Video XML Sitemaps. — `2026-12-22` · `#video-seo` `#json-ld` `#schema-org`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Technical SEO & Site Audits (48)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (38)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (10)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (10)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (5)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (10)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
+[Technical SEO & Site Audits (48)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (39)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (10)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (10)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (5)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (10)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
 
 ---
 
@@ -142,6 +142,7 @@
 - [beyondseo](https://github.com/beyondtahir/beyondseo) — Your AI SEO house. Audit your website, write useful content, compare competitors and plan backlinks inside your AI assistant. Free and open source. — `★296` · `Python` · `MIT` · `#aeo` `#agent-skills` `#ai-agents`
 - [AI Visibility Tracker](https://ai-visibility.richexplorer.com/) — Desktop app for Mac and Windows that measures brand mentions and citations in ChatGPT, Claude, Gemini, Perplexity and Grok through provider APIs with your own keys, with a daily scoreboard and PDF or CSV reports. — `#aeo` `#geo` `#ai-search`
 - [Fenn.sh](https://fenn.sh/) — AI search visibility tool that audits how AI answer engines see a website, tracks prompts across AI assistants and suggests fixes, with changes queued for a person to approve. — `#aeo` `#geo` `#ai-search`
+- [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker?utm_source=github-buttercannfly&utm_medium=github&utm_campaign=staila) — Free check that asks ChatGPT, Gemini and Claude five buyer questions for a site's category and shows whether each names the brand and which companies it names instead. Asks for a work email. — `#geo` `#aeo` `#ai-visibility`
 
 ### Keyword Research & Content SEO
 
@@ -280,4 +281,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **136** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-23_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **137** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-24_
