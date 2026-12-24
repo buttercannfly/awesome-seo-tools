@@ -1,0 +1,16 @@
+{
+  "name": "Enfect Sitemap Extractor",
+  "url": "https://www.enfect.com/url-tools/sitemap-extractor",
+  "description": "Extracts URLs from XML sitemaps and sitemap indexes, optionally checks their HTTP status codes, and exports the results as CSV.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "sitemap",
+    "xml",
+    "csv"
+  ],
+  "affiliation": true,
+  "submitted_by": "w2816771",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-24"
+}
