@@ -25,7 +25,7 @@ technical-seo-audits, geo-ai-search, keyword-content-seo, rank-tracking-analytic
 - Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/submit.schema.json
-- Complete JSON Index (138 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json
+- Complete JSON Index (139 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/entries/_template.json
 
 ## Related Directories
@@ -33,7 +33,7 @@ technical-seo-audits, geo-ai-search, keyword-content-seo, rank-tracking-analytic
 - https://github.com/buttercannfly/awesome-ai-tools — AI SaaS, Indie Apps, Media, Automation & Growth Tools
 - https://github.com/buttercannfly/awesome-chrome-extensions — AI Browser Copilots, DevTools, Productivity & Privacy Chrome Extensions
 
-## Top Active Entries (60 / 138)
+## Top Active Entries (60 / 139)
 - [marketingskills](https://github.com/coreyhaines31/marketingskills) [★67.1k] (keyword-content-seo): Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 - [Umami](https://github.com/umami-software/umami) [★40.9k] (rank-tracking-analytics): Simple, fast, privacy-focused open-source web analytics platform serving as a lightweight Google Analytics alternative.
 - [Claude Seo](https://github.com/AgriciDaniel/claude-seo) [★36.3k] (geo-ai-search): Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce,...
@@ -95,4 +95,4 @@ technical-seo-audits, geo-ai-search, keyword-content-seo, rank-tracking-analytic
 - [Schema Org](https://github.com/spatie/schema-org) [★1.5k] (technical-seo-audits): A fluent builder Schema.org types and ld+json generator
 - [advertools](https://github.com/eliasdabbas/advertools) [★1.5k] (keyword-content-seo): advertools - online marketing productivity and analysis tools
 
-_(Showing top 60 of 138 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json for the complete catalog.)_
+_(Showing top 60 of 139 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json for the complete catalog.)_

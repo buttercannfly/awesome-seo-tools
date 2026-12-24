@@ -1,0 +1,16 @@
+{
+  "name": "Enfect Redirect Checker",
+  "url": "https://www.enfect.com/url-tools/redirect-detector",
+  "description": "Traces HTTP redirects one hop at a time, shows the status code at each step, and flags loops before users open the destination.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "redirects",
+    "http",
+    "technical-seo"
+  ],
+  "affiliation": true,
+  "submitted_by": "w2816771",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-24"
+}

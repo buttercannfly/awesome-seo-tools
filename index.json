@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
     }
   ],
-  "entry_count": 138,
+  "entry_count": 139,
   "updated_at": "2026-12-24",
   "entries": [
     {
@@ -2862,6 +2862,23 @@
       "submitted_by": "richexplorer",
       "submitted_by_ai": false,
       "added_at": "2026-12-23"
+    },
+    {
+      "slug": "enfect-redirect-checker",
+      "name": "Enfect Redirect Checker",
+      "url": "https://www.enfect.com/url-tools/redirect-detector",
+      "description": "Traces HTTP redirects one hop at a time, shows the status code at each step, and flags loops before users open the destination.",
+      "category": "technical-seo-audits",
+      "tags": [
+        "redirects",
+        "http",
+        "technical-seo"
+      ],
+      "affiliation": true,
+      "submitted_by": "w2816771",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-24"
     },
     {
       "slug": "enfect-sitemap-extractor",
