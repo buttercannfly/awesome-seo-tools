@@ -1,6 +1,6 @@
 # 📈 Awesome SEO Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-139-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-140-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-seo-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-seo-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/seo-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`139` active · `130` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`140` active · `131` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -32,18 +32,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/seo-tools/feed.xml))
 
+- [GSC PAP](https://gscpap.com/) — Hosted MCP server and six SEO skills for your own Google Search Console, GA4 and Bing data, with history kept past 16 months. Hosted server is closed source; plugin and skills are MIT. — `★2` · `MIT` · [GitHub](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) · `2026-12-25` · `#search-console` `#ga4` `#mcp`
 - [Enfect Redirect Checker](https://www.enfect.com/url-tools/redirect-detector) — Traces HTTP redirects one hop at a time, shows the status code at each step, and flags loops before users open the destination. — `2026-12-24` · `#redirects` `#http` `#technical-seo`
 - [Enfect Sitemap Extractor](https://www.enfect.com/url-tools/sitemap-extractor) — Extracts URLs from XML sitemaps and sitemap indexes, optionally checks their HTTP status codes, and exports the results as CSV. — `2026-12-24` · `#sitemap` `#xml` `#csv`
 - [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker?utm_source=github-buttercannfly&utm_medium=github&utm_campaign=staila) — Free check that asks ChatGPT, Gemini and Claude five buyer questions for a site's category and shows whether each names the brand and which companies it names instead. Asks for a work email. — `2026-12-24` · `#geo` `#aeo` `#ai-visibility`
 - [AI Visibility Tracker](https://ai-visibility.richexplorer.com/) — Desktop app for Mac and Windows that measures brand mentions and citations in ChatGPT, Claude, Gemini, Perplexity and Grok through provider APIs with your own keys, with a daily scoreboard and PDF or CSV reports. — `2026-12-23` · `#aeo` `#geo` `#ai-search`
 - [Fenn.sh](https://fenn.sh/) — AI search visibility tool that audits how AI answer engines see a website, tracks prompts across AI assistants and suggests fixes, with changes queued for a person to approve. — `2026-12-23` · `#aeo` `#geo` `#ai-search`
-- [Indexa](https://indexa.richexplorer.com/) — Desktop app for Mac and Windows that checks a sitemap daily and submits new and changed URLs to IndexNow engines such as Bing, Yandex, Naver and Seznam, and to Google's Indexing API for eligible job and livestream pages. — `2026-12-23` · `#indexnow` `#indexing` `#sitemap`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Technical SEO & Site Audits (50)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (39)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (10)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (10)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (5)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (10)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
+[Technical SEO & Site Audits (50)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (39)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (10)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (11)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (5)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (10)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
 
 ---
 
@@ -171,6 +171,7 @@
 - [seo](https://github.com/iannuttall/seo) — SEO for agent-native teams. Your agent gets your real Search Console, Google Analytics, Bing and crawl data through an MCP server and CLI, so it stops guessing. — `★691` · `TypeScript` · `Apache-2.0` · `#ai-agents` `#cli` `#gemini-cli-extension`
 - [Search Console Mcp](https://github.com/saurabhsharma2u/search-console-mcp) — Search &amp; analytics data as infrastructure — MCP server for Google Search Console, Bing Webmaster Tools, Google Adsense and GA4, designed for AI agents and automation. — `★346` · `TypeScript` · `MIT` · `#adsense` `#bing-webmaster` `#ga4`
 - [Mcp Server Gsc](https://github.com/ahonn/mcp-server-gsc) — A Model Context Protocol (MCP) server providing access to Google Search Console — `★296` · `TypeScript` · `MIT`
+- [GSC PAP](https://gscpap.com/) — Hosted MCP server and six SEO skills for your own Google Search Console, GA4 and Bing data, with history kept past 16 months. Hosted server is closed source; plugin and skills are MIT. — `★2` · `MIT` · [GitHub](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) · `#search-console` `#ga4` `#mcp`
 
 ### Backlinks, Digital PR & Citations
 
@@ -283,4 +284,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **139** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-24_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **140** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_

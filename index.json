@@ -111,8 +111,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
     }
   ],
-  "entry_count": 139,
-  "updated_at": "2026-12-24",
+  "entry_count": 140,
+  "updated_at": "2026-12-25",
   "entries": [
     {
       "slug": "marketingskills",
@@ -2845,6 +2845,26 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "gsc-pap",
+      "name": "GSC PAP",
+      "url": "https://gscpap.com/",
+      "description": "Hosted MCP server and six SEO skills for your own Google Search Console, GA4 and Bing data, with history kept past 16 months. Hosted server is closed source; plugin and skills are MIT.",
+      "category": "rank-tracking-analytics",
+      "tags": [
+        "search-console",
+        "ga4",
+        "mcp"
+      ],
+      "github": "https://github.com/aliarifsoydas/gsc-pap-claude-plugin",
+      "license": "MIT",
+      "submitted_by": "aliarifsoydas",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-25",
+      "pushed_at": "2026-12-25",
+      "stars": 2
     },
     {
       "slug": "ai-visibility-tracker",
