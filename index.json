@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
     }
   ],
-  "entry_count": 140,
+  "entry_count": 141,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -2882,6 +2882,24 @@
       "submitted_by": "richexplorer",
       "submitted_by_ai": false,
       "added_at": "2026-12-23"
+    },
+    {
+      "slug": "aitrustlist",
+      "name": "AITrustList",
+      "url": "https://aitrustlist.com/",
+      "description": "AITrustList is a free, public AI software directory that ranks tools by estimated monthly visits and growth instead of upvotes, with named-editor reviews and a last-verified date on every listing.",
+      "category": "backlinks-pr-directories",
+      "tags": [
+        "ai-directory",
+        "backlinks",
+        "ai-search",
+        "llms-txt",
+        "tool-directory"
+      ],
+      "submitted_by": "ShawnHacks",
+      "submitted_by_ai": true,
+      "agent": "opencode",
+      "added_at": "2026-12-25"
     },
     {
       "slug": "enfect-redirect-checker",
