@@ -1,6 +1,6 @@
 # 📈 Awesome SEO Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-141-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-142-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-seo-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-seo-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/seo-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`141` active · `131` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`142` active · `131` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -33,17 +33,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/seo-tools/feed.xml))
 
 - [GSC PAP](https://gscpap.com/) — Hosted MCP server and six SEO skills for your own Google Search Console, GA4 and Bing data, with history kept past 16 months. Hosted server is closed source; plugin and skills are MIT. — `★2` · `MIT` · [GitHub](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) · `2026-12-25` · `#search-console` `#ga4` `#mcp`
+- [AIHuntList](https://aihuntlist.com/) — AIHuntList is a free AI product discovery platform for browsing tools by category, tag and use case. Every listing is checked by an editor for accuracy, category fit and pricing before it is published. — `2026-12-25` · `#ai-directory` `#backlinks` `#ai-search`
 - [AITrustList](https://aitrustlist.com/) — AITrustList is a free, public AI software directory that ranks tools by estimated monthly visits and growth instead of upvotes, with named-editor reviews and a last-verified date on every listing. — `2026-12-25` · `#ai-directory` `#backlinks` `#ai-search`
 - [Enfect Redirect Checker](https://www.enfect.com/url-tools/redirect-detector) — Traces HTTP redirects one hop at a time, shows the status code at each step, and flags loops before users open the destination. — `2026-12-24` · `#redirects` `#http` `#technical-seo`
 - [Enfect Sitemap Extractor](https://www.enfect.com/url-tools/sitemap-extractor) — Extracts URLs from XML sitemaps and sitemap indexes, optionally checks their HTTP status codes, and exports the results as CSV. — `2026-12-24` · `#sitemap` `#xml` `#csv`
 - [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker?utm_source=github-buttercannfly&utm_medium=github&utm_campaign=staila) — Free check that asks ChatGPT, Gemini and Claude five buyer questions for a site's category and shows whether each names the brand and which companies it names instead. Asks for a work email. — `2026-12-24` · `#geo` `#aeo` `#ai-visibility`
-- [AI Visibility Tracker](https://ai-visibility.richexplorer.com/) — Desktop app for Mac and Windows that measures brand mentions and citations in ChatGPT, Claude, Gemini, Perplexity and Grok through provider APIs with your own keys, with a daily scoreboard and PDF or CSV reports. — `2026-12-23` · `#aeo` `#geo` `#ai-search`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Technical SEO & Site Audits (50)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (39)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (10)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (11)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (6)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (10)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
+[Technical SEO & Site Audits (50)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (39)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (10)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (11)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (7)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (10)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
 
 ---
 
@@ -180,6 +180,7 @@
 - [vulpea](https://github.com/d12frosted/vulpea) — Database layer for org-mode notes with async indexing, rich queries, backlink discovery, and external change detection. Scales to 100k+ notes. — `★483` · `Emacs Lisp` · `GPL-3.0` · `#emacs-lisp` `#note-taking` `#org-mode`
 - [Backlink Pilot](https://github.com/s87343472/backlink-pilot) — Automated backlink submission toolkit for indie hackers — submit your product to directory sites, awesome-lists, and search engines with one command — `★454` · `MIT` · `#automation` `#awesome-lists` `#backlinks`
 - [Rare Big Deal](https://github.com/danmindru/rare-big-deal) — App deals for Black Friday/Cyber Monday etc. Free to submit yours! — `★453` · `MDX` · `#apps` `#backlink` `#black-friday`
+- [AIHuntList](https://aihuntlist.com/) — AIHuntList is a free AI product discovery platform for browsing tools by category, tag and use case. Every listing is checked by an editor for accuracy, category fit and pricing before it is published. — `#ai-directory` `#backlinks` `#ai-search`
 - [AITrustList](https://aitrustlist.com/) — AITrustList is a free, public AI software directory that ranks tools by estimated monthly visits and growth instead of upvotes, with named-editor reviews and a last-verified date on every listing. — `#ai-directory` `#backlinks` `#ai-search`
 
 ### Programmatic SEO & Scrapers
@@ -285,4 +286,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **141** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **142** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_
