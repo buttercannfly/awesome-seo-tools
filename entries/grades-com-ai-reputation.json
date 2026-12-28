@@ -1,0 +1,15 @@
+{
+  "name": "Grades.com AI Reputation",
+  "url": "https://www.grades.com/product/ai-reputation",
+  "description": "Shows what ChatGPT, Gemini, Perplexity and Claude tell customers about a business, an AI sentiment score you can track over time, and which review sites those answers cite. Part of Grades.com; paid plans with a 14-day trial.",
+  "category": "geo-ai-search",
+  "tags": [
+    "geo",
+    "ai-visibility",
+    "reviews",
+    "reputation"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
