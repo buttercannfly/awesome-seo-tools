@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/jekyll/jekyll-seo-tag",
   "license": "MIT",
-  "stars": 1732,
+  "stars": 1733,
   "language": "Ruby",
   "pushed_at": "2026-09-29",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 1732,
+  "stars_delta_7d": 1,
+  "checked_at": "2026-12-28"
 }

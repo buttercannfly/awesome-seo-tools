@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/avansaber/seo-monster",
   "license": "MIT",
-  "stars": 485,
+  "stars": 488,
   "language": "Python",
   "pushed_at": "2026-11-18",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 485,
+  "stars_delta_7d": 3,
+  "checked_at": "2026-12-28"
 }

@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/AminForou/mcp-gsc",
   "license": "MIT",
-  "stars": 2456,
+  "stars": 2512,
   "language": "Python",
   "pushed_at": "2026-12-09",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 2456,
+  "stars_delta_7d": 56,
+  "checked_at": "2026-12-28"
 }

@@ -11,10 +11,13 @@
   ],
   "github": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
   "license": "MIT",
-  "stars": 9821,
+  "stars": 9877,
   "pushed_at": "2026-10-27",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 9821,
+  "stars_delta_7d": 56,
+  "checked_at": "2026-12-28"
 }

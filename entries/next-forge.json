@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/vercel/next-forge",
   "license": "MIT",
-  "stars": 7820,
+  "stars": 7826,
   "language": "TypeScript",
   "pushed_at": "2026-12-08",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 7820,
+  "stars_delta_7d": 6,
+  "checked_at": "2026-12-28"
 }

@@ -112,7 +112,7 @@
     }
   ],
   "entry_count": 142,
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-28",
   "entries": [
     {
       "slug": "marketingskills",
@@ -171,13 +171,41 @@
       ],
       "github": "https://github.com/AgriciDaniel/claude-seo",
       "license": "MIT",
-      "stars": 36259,
+      "stars": 37127,
       "language": "Python",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-24",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 36259,
+      "stars_delta_7d": 868,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "open-seo",
+      "name": "Open Seo",
+      "url": "https://github.com/every-app/open-seo",
+      "description": "Open source alternative to Semrush and Ahrefs",
+      "category": "technical-seo-audits",
+      "tags": [
+        "backlink-analysis",
+        "google-search-console-mc",
+        "keyword-research",
+        "mcp"
+      ],
+      "github": "https://github.com/every-app/open-seo",
+      "license": "MIT",
+      "stars": 31624,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-24",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 31091,
+      "stars_delta_7d": 533,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "google-lighthouse",
@@ -201,28 +229,6 @@
       "language": "JavaScript"
     },
     {
-      "slug": "open-seo",
-      "name": "Open Seo",
-      "url": "https://github.com/every-app/open-seo",
-      "description": "Open source alternative to Semrush and Ahrefs",
-      "category": "technical-seo-audits",
-      "tags": [
-        "backlink-analysis",
-        "google-search-console-mc",
-        "keyword-research",
-        "mcp"
-      ],
-      "github": "https://github.com/every-app/open-seo",
-      "license": "MIT",
-      "stars": 31091,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-15",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
       "slug": "head",
       "name": "HEAD",
       "url": "https://github.com/joshbuchea/HEAD",
@@ -240,7 +246,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "open-seo-mcp-claude-skills",
@@ -256,13 +263,16 @@
       ],
       "github": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
       "license": "MIT",
-      "stars": 13084,
+      "stars": 13192,
       "language": "Shell",
       "pushed_at": "2026-12-03",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 13084,
+      "stars_delta_7d": 108,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "geo-seo-claude",
@@ -293,12 +303,16 @@
         "claude-marketing-skills"
       ],
       "github": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
-      "stars": 10105,
-      "pushed_at": "2026-12-03",
+      "stars": 10246,
+      "pushed_at": "2026-12-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 10105,
+      "stars_delta_7d": 141,
+      "checked_at": "2026-12-28",
+      "language": "JavaScript"
     },
     {
       "slug": "google-ads-meta-ads-mcp",
@@ -314,12 +328,15 @@
       ],
       "github": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
       "license": "MIT",
-      "stars": 9821,
+      "stars": 9877,
       "pushed_at": "2026-10-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 9821,
+      "stars_delta_7d": 56,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "next-seo",
@@ -335,13 +352,16 @@
       ],
       "github": "https://github.com/garmeeh/next-seo",
       "license": "MIT",
-      "stars": 8546,
+      "stars": 8553,
       "language": "TypeScript",
       "pushed_at": "2026-07-29",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 8546,
+      "stars_delta_7d": 7,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "next-forge",
@@ -357,13 +377,16 @@
       ],
       "github": "https://github.com/vercel/next-forge",
       "license": "MIT",
-      "stars": 7820,
+      "stars": 7826,
       "language": "TypeScript",
       "pushed_at": "2026-12-08",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 7820,
+      "stars_delta_7d": 6,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "seomachine",
@@ -373,13 +396,16 @@
       "category": "keyword-content-seo",
       "github": "https://github.com/TheCraigHewitt/seomachine",
       "license": "MIT",
-      "stars": 7694,
+      "stars": 7706,
       "language": "Python",
       "pushed_at": "2026-10-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 7694,
+      "stars_delta_7d": 12,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "next-enterprise",
@@ -395,13 +421,16 @@
       ],
       "github": "https://github.com/Blazity/next-enterprise",
       "license": "MIT",
-      "stars": 7470,
-      "language": "TypeScript",
-      "pushed_at": "2026-12-16",
+      "stars": 7473,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 7470,
+      "stars_delta_7d": 3,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "publii",
@@ -417,13 +446,16 @@
       ],
       "github": "https://github.com/GetPublii/Publii",
       "license": "GPL-3.0",
-      "stars": 7440,
+      "stars": 7452,
       "language": "HTML",
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-22",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 7440,
+      "stars_delta_7d": 12,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "lighthouse-ci",
@@ -459,13 +491,16 @@
       ],
       "github": "https://github.com/darkzOGx/youtube-automation-agent",
       "license": "MIT",
-      "stars": 5743,
+      "stars": 5869,
       "language": "JavaScript",
-      "pushed_at": "2026-12-11",
+      "pushed_at": "2026-12-21",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 5743,
+      "stars_delta_7d": 126,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "aimeos",
@@ -546,12 +581,15 @@
       ],
       "github": "https://github.com/nowork-studio/notfair-plugin",
       "license": "MIT",
-      "stars": 4429,
-      "pushed_at": "2026-12-14",
+      "stars": 4457,
+      "pushed_at": "2026-12-24",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4429,
+      "stars_delta_7d": 28,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "geoflow",
@@ -588,13 +626,16 @@
         "marketing"
       ],
       "github": "https://github.com/naxiaoduo/1000UserGuide",
-      "stars": 4184,
+      "stars": 4187,
       "language": "HTML",
       "pushed_at": "2026-11-19",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 4184,
+      "stars_delta_7d": 3,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "ai-marketing-skills",
@@ -604,13 +645,16 @@
       "category": "other",
       "github": "https://github.com/ericosiu/ai-marketing-skills",
       "license": "MIT",
-      "stars": 3980,
+      "stars": 4032,
       "language": "Python",
-      "pushed_at": "2026-12-13",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 3980,
+      "stars_delta_7d": 52,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "lighthouse",
@@ -669,13 +713,16 @@
       ],
       "github": "https://github.com/addyosmani/web-quality-skills",
       "license": "MIT",
-      "stars": 3338,
+      "stars": 3376,
       "language": "Shell",
       "pushed_at": "2026-08-24",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 3338,
+      "stars_delta_7d": 38,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "aaron-marketing-skills",
@@ -713,13 +760,16 @@
       ],
       "github": "https://github.com/AgriciDaniel/claude-blog",
       "license": "MIT",
-      "stars": 3169,
+      "stars": 3250,
       "language": "Python",
       "pushed_at": "2026-12-15",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 3169,
+      "stars_delta_7d": 81,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "translate",
@@ -729,13 +779,16 @@
       "category": "other",
       "github": "https://github.com/xnx3/translate",
       "license": "MIT",
-      "stars": 3146,
+      "stars": 3150,
       "language": "JavaScript",
       "pushed_at": "2026-12-14",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 3146,
+      "stars_delta_7d": 4,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "vuesion",
@@ -751,13 +804,16 @@
       ],
       "github": "https://github.com/vuesion/vuesion",
       "license": "MIT",
-      "stars": 2869,
+      "stars": 2871,
       "language": "Vue",
       "pushed_at": "2026-10-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 2869,
+      "stars_delta_7d": 2,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "meta-tags",
@@ -773,13 +829,16 @@
       ],
       "github": "https://github.com/kpumuk/meta-tags",
       "license": "MIT",
-      "stars": 2804,
+      "stars": 2806,
       "language": "Ruby",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 2804,
+      "stars_delta_7d": 2,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "llms-txt",
@@ -811,12 +870,15 @@
       ],
       "github": "https://github.com/Illyism/seo-skills",
       "license": "MIT",
-      "stars": 2653,
+      "stars": 2721,
       "pushed_at": "2026-12-15",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 2653,
+      "stars_delta_7d": 68,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "laravel-sitemap",
@@ -898,13 +960,16 @@
       ],
       "github": "https://github.com/AminForou/mcp-gsc",
       "license": "MIT",
-      "stars": 2456,
+      "stars": 2512,
       "language": "Python",
       "pushed_at": "2026-12-09",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 2456,
+      "stars_delta_7d": 56,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "new-term-radar",
@@ -920,13 +985,16 @@
       ],
       "github": "https://github.com/zhuyansen/new-term-radar",
       "license": "MIT",
-      "stars": 2298,
+      "stars": 2311,
       "language": "Python",
       "pushed_at": "2026-12-14",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 2298,
+      "stars_delta_7d": 13,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "serpbear",
@@ -945,9 +1013,12 @@
       "submitted_by_ai": true,
       "agent": "seed",
       "added_at": "2026-12-19",
-      "stars": 2222,
+      "stars": 2237,
       "pushed_at": "2026-10-30",
-      "language": "TypeScript"
+      "language": "TypeScript",
+      "stars_prev": 2222,
+      "stars_delta_7d": 15,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "hatamoto",
@@ -985,13 +1056,16 @@
       ],
       "github": "https://github.com/stevenvachon/broken-link-checker",
       "license": "MIT",
-      "stars": 2081,
+      "stars": 2082,
       "language": "JavaScript",
       "pushed_at": "2026-09-07",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 2081,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "wordpress-seo",
@@ -1034,7 +1108,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "opc-skills",
@@ -1072,13 +1147,16 @@
       ],
       "github": "https://github.com/tsingyuai/growth-lab",
       "license": "Apache-2.0",
-      "stars": 1922,
+      "stars": 1925,
       "language": "Python",
       "pushed_at": "2026-11-13",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1922,
+      "stars_delta_7d": 3,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "knppaginatorbundle",
@@ -1096,11 +1174,12 @@
       "license": "MIT",
       "stars": 1824,
       "language": "PHP",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-22",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "seo-skills-everyinfra",
@@ -1131,13 +1210,16 @@
       "description": "deciduous_tree: Low-contrast Vim color scheme based on Seoul Colors",
       "category": "other",
       "github": "https://github.com/junegunn/seoul256.vim",
-      "stars": 1755,
+      "stars": 1754,
       "language": "Vim Script",
       "pushed_at": "2026-07-15",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1755,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "jekyll-seo-tag",
@@ -1153,13 +1235,41 @@
       ],
       "github": "https://github.com/jekyll/jekyll-seo-tag",
       "license": "MIT",
-      "stars": 1732,
+      "stars": 1733,
       "language": "Ruby",
       "pushed_at": "2026-09-29",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1732,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "reverse-engineer-marketing",
+      "name": "Reverse Engineer Marketing",
+      "url": "https://github.com/dansugc/reverse-engineer-marketing",
+      "description": "Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses your Claude Code or Codex plan.",
+      "category": "open-source-seo",
+      "tags": [
+        "ad-library",
+        "ai-agents",
+        "claude-code",
+        "codex"
+      ],
+      "github": "https://github.com/dansugc/reverse-engineer-marketing",
+      "license": "MIT",
+      "stars": 1727,
+      "language": "HTML",
+      "pushed_at": "2026-12-14",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 1669,
+      "stars_delta_7d": 58,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "sitemap-js",
@@ -1197,13 +1307,16 @@
       ],
       "github": "https://github.com/karust/openserp",
       "license": "MIT",
-      "stars": 1694,
+      "stars": 1712,
       "language": "Go",
       "pushed_at": "2026-11-25",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1694,
+      "stars_delta_7d": 18,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "jampack",
@@ -1219,13 +1332,16 @@
       ],
       "github": "https://github.com/divriots/jampack",
       "license": "MIT",
-      "stars": 1693,
+      "stars": 1694,
       "language": "TypeScript",
       "pushed_at": "2026-12-01",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1693,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "apollo-universal-starter-kit",
@@ -1243,33 +1359,12 @@
       "license": "MIT",
       "stars": 1676,
       "language": "JavaScript",
-      "pushed_at": "2026-12-06",
+      "pushed_at": "2026-12-23",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "reverse-engineer-marketing",
-      "name": "Reverse Engineer Marketing",
-      "url": "https://github.com/dansugc/reverse-engineer-marketing",
-      "description": "Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses your Claude Code or Codex plan.",
-      "category": "open-source-seo",
-      "tags": [
-        "ad-library",
-        "ai-agents",
-        "claude-code",
-        "codex"
-      ],
-      "github": "https://github.com/dansugc/reverse-engineer-marketing",
-      "license": "MIT",
-      "stars": 1669,
-      "language": "HTML",
-      "pushed_at": "2026-12-14",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "flashlight",
@@ -1307,13 +1402,16 @@
       ],
       "github": "https://github.com/aimeos/aimeos-typo3",
       "license": "GPL-3.0",
-      "stars": 1588,
+      "stars": 1587,
       "language": "PHP",
       "pushed_at": "2026-12-11",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1588,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "geo-optimizer-skill",
@@ -1338,6 +1436,31 @@
       "added_at": "2026-12-19"
     },
     {
+      "slug": "advertools",
+      "name": "advertools",
+      "url": "https://github.com/eliasdabbas/advertools",
+      "description": "advertools - online marketing productivity and analysis tools",
+      "category": "keyword-content-seo",
+      "tags": [
+        "advertising",
+        "adwords",
+        "digital-marketing",
+        "google-ads"
+      ],
+      "github": "https://github.com/eliasdabbas/advertools",
+      "license": "MIT",
+      "stars": 1518,
+      "language": "Python",
+      "pushed_at": "2026-06-30",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 1513,
+      "stars_delta_7d": 5,
+      "checked_at": "2026-12-28"
+    },
+    {
       "slug": "schema-org",
       "name": "Schema Org",
       "url": "https://github.com/spatie/schema-org",
@@ -1360,28 +1483,6 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "advertools",
-      "name": "advertools",
-      "url": "https://github.com/eliasdabbas/advertools",
-      "description": "advertools - online marketing productivity and analysis tools",
-      "category": "keyword-content-seo",
-      "tags": [
-        "advertising",
-        "adwords",
-        "digital-marketing",
-        "google-ads"
-      ],
-      "github": "https://github.com/eliasdabbas/advertools",
-      "license": "MIT",
-      "stars": 1513,
-      "language": "Python",
-      "pushed_at": "2026-06-30",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
       "slug": "python-seo-analyzer",
       "name": "Python Seo Analyzer",
       "url": "https://github.com/sethblack/python-seo-analyzer",
@@ -1394,13 +1495,16 @@
         "python-seo-analyzer"
       ],
       "github": "https://github.com/sethblack/python-seo-analyzer",
-      "stars": 1503,
+      "stars": 1505,
       "language": "Python",
-      "pushed_at": "2026-11-21",
+      "pushed_at": "2026-12-26",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1503,
+      "stars_delta_7d": 2,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "motionbook",
@@ -1432,33 +1536,16 @@
       "category": "geo-ai-search",
       "github": "https://github.com/harlan-zw/nuxt-seo",
       "license": "MIT",
-      "stars": 1463,
+      "stars": 1465,
       "language": "TypeScript",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "astro-seo",
-      "name": "Astro Seo",
-      "url": "https://github.com/jonasmerlin/astro-seo",
-      "description": "Makes it easy to add information that is relevant for SEO to your Astro app.",
-      "category": "open-source-seo",
-      "tags": [
-        "astro",
-        "seo"
-      ],
-      "github": "https://github.com/jonasmerlin/astro-seo",
-      "license": "MIT",
-      "stars": 1429,
-      "language": "Astro",
-      "pushed_at": "2026-08-28",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1463,
+      "stars_delta_7d": 2,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "goose-skills",
@@ -1474,13 +1561,39 @@
       ],
       "github": "https://github.com/gooseworks-ai/goose-skills",
       "license": "MIT",
-      "stars": 1423,
+      "stars": 1433,
       "language": "JavaScript",
       "pushed_at": "2026-11-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1423,
+      "stars_delta_7d": 10,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "astro-seo",
+      "name": "Astro Seo",
+      "url": "https://github.com/jonasmerlin/astro-seo",
+      "description": "Makes it easy to add information that is relevant for SEO to your Astro app.",
+      "category": "open-source-seo",
+      "tags": [
+        "astro",
+        "seo"
+      ],
+      "github": "https://github.com/jonasmerlin/astro-seo",
+      "license": "MIT",
+      "stars": 1431,
+      "language": "Astro",
+      "pushed_at": "2026-08-28",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 1429,
+      "stars_delta_7d": 2,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "gtm-engineer-skills",
@@ -1496,13 +1609,16 @@
       ],
       "github": "https://github.com/onvoyage-ai/gtm-engineer-skills",
       "license": "MIT",
-      "stars": 1388,
+      "stars": 1396,
       "language": "HTML",
       "pushed_at": "2026-10-11",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1388,
+      "stars_delta_7d": 8,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "php-sitemap",
@@ -1524,7 +1640,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "quien",
@@ -1634,7 +1751,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "alwrity",
@@ -1649,35 +1767,16 @@
         "ai-digital-marketing"
       ],
       "github": "https://github.com/ALwrity/ALwrity",
-      "stars": 1249,
+      "stars": 1250,
       "language": "Python",
       "pushed_at": "2026-11-30",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "marketing-skills",
-      "name": "Marketing Skills",
-      "url": "https://github.com/kostja94/marketing-skills",
-      "description": "Agent Skills for Marketing — SEO, Social, Influencer & More. 160+ open-source skills for SEO, content, 40+ page types, paid ads, channels, and strategies. Add project context; get tailored, production-ready output....",
-      "category": "other",
-      "tags": [
-        "agent-skills",
-        "cursor",
-        "growth-marketing",
-        "marketing"
-      ],
-      "github": "https://github.com/kostja94/marketing-skills",
-      "license": "MIT",
-      "stars": 1202,
-      "language": "Python",
-      "pushed_at": "2026-12-12",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1249,
+      "stars_delta_7d": 1,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "claude-skills",
@@ -1693,13 +1792,66 @@
       ],
       "github": "https://github.com/rampstackco/claude-skills",
       "license": "MIT",
-      "stars": 1201,
+      "stars": 1228,
       "language": "JavaScript",
       "pushed_at": "2026-11-16",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1201,
+      "stars_delta_7d": 27,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "marketing-skills",
+      "name": "Marketing Skills",
+      "url": "https://github.com/kostja94/marketing-skills",
+      "description": "Agent Skills for Marketing — SEO, Social, Influencer & More. 160+ open-source skills for SEO, content, 40+ page types, paid ads, channels, and strategies. Add project context; get tailored, production-ready output....",
+      "category": "other",
+      "tags": [
+        "agent-skills",
+        "cursor",
+        "growth-marketing",
+        "marketing"
+      ],
+      "github": "https://github.com/kostja94/marketing-skills",
+      "license": "MIT",
+      "stars": 1217,
+      "language": "Python",
+      "pushed_at": "2026-12-12",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 1202,
+      "stars_delta_7d": 15,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "claude-youtube",
+      "name": "Claude Youtube",
+      "url": "https://github.com/AgriciDaniel/claude-youtube",
+      "description": "Claude Code skill for YouTube creators — channel audits, video SEO, retention scripts, thumbnails, content strategy, Shorts optimization, analytics, monetization, and more.",
+      "category": "technical-seo-audits",
+      "tags": [
+        "ai",
+        "ai-content",
+        "claude-code",
+        "claude-code-skill"
+      ],
+      "github": "https://github.com/AgriciDaniel/claude-youtube",
+      "license": "MIT",
+      "stars": 1214,
+      "language": "Python",
+      "pushed_at": "2026-12-24",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 1109,
+      "stars_delta_7d": 105,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "librecrawl",
@@ -1715,13 +1867,16 @@
       ],
       "github": "https://github.com/PhialsBasement/LibreCrawl",
       "license": "MIT",
-      "stars": 1183,
+      "stars": 1203,
       "language": "Python",
       "pushed_at": "2026-12-05",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1183,
+      "stars_delta_7d": 20,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "agentic-seo-skill",
@@ -1737,13 +1892,66 @@
       ],
       "github": "https://github.com/Bhanunamikaze/Agentic-SEO-Skill",
       "license": "MIT",
-      "stars": 1169,
+      "stars": 1202,
       "language": "Python",
       "pushed_at": "2026-10-14",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1169,
+      "stars_delta_7d": 33,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "boring-marketing-skills",
+      "name": "Boring Marketing Skills",
+      "url": "https://github.com/boringmarketer/boring-marketing-skills",
+      "description": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
+      "category": "geo-ai-search",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex"
+      ],
+      "github": "https://github.com/boringmarketer/boring-marketing-skills",
+      "license": "MIT",
+      "stars": 1179,
+      "language": "Python",
+      "pushed_at": "2026-11-17",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 1110,
+      "stars_delta_7d": 69,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "rankme-fast",
+      "name": "rankme.fast",
+      "url": "https://github.com/SelmiAbderrahim/rankme.fast",
+      "description": "The self-hosted SEO platform.",
+      "category": "technical-seo-audits",
+      "tags": [
+        "screaming-frog",
+        "screaming-frog-release-s",
+        "screaming-frog-seo-spide",
+        "semrush"
+      ],
+      "github": "https://github.com/SelmiAbderrahim/rankme.fast",
+      "license": "AGPL-3.0",
+      "stars": 1157,
+      "language": "TypeScript",
+      "pushed_at": "2026-10-28",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 1113,
+      "stars_delta_7d": 44,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "jev-seo",
@@ -1753,13 +1961,16 @@
       "category": "technical-seo-audits",
       "github": "https://github.com/AgriciDaniel/jev-seo",
       "license": "MIT",
-      "stars": 1133,
+      "stars": 1147,
       "language": "Python",
-      "pushed_at": "2026-09-22",
+      "pushed_at": "2026-12-24",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1133,
+      "stars_delta_7d": 14,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "valaxy",
@@ -1784,72 +1995,6 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "rankme-fast",
-      "name": "rankme.fast",
-      "url": "https://github.com/SelmiAbderrahim/rankme.fast",
-      "description": "The self-hosted SEO platform.",
-      "category": "technical-seo-audits",
-      "tags": [
-        "screaming-frog",
-        "screaming-frog-release-s",
-        "screaming-frog-seo-spide",
-        "semrush"
-      ],
-      "github": "https://github.com/SelmiAbderrahim/rankme.fast",
-      "license": "AGPL-3.0",
-      "stars": 1113,
-      "language": "TypeScript",
-      "pushed_at": "2026-10-28",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "boring-marketing-skills",
-      "name": "Boring Marketing Skills",
-      "url": "https://github.com/boringmarketer/boring-marketing-skills",
-      "description": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
-      "category": "geo-ai-search",
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "codex"
-      ],
-      "github": "https://github.com/boringmarketer/boring-marketing-skills",
-      "license": "MIT",
-      "stars": 1110,
-      "language": "Python",
-      "pushed_at": "2026-11-17",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
-      "slug": "claude-youtube",
-      "name": "Claude Youtube",
-      "url": "https://github.com/AgriciDaniel/claude-youtube",
-      "description": "Claude Code skill for YouTube creators — channel audits, video SEO, retention scripts, thumbnails, content strategy, Shorts optimization, analytics, monetization, and more.",
-      "category": "technical-seo-audits",
-      "tags": [
-        "ai",
-        "ai-content",
-        "claude-code",
-        "claude-code-skill"
-      ],
-      "github": "https://github.com/AgriciDaniel/claude-youtube",
-      "license": "MIT",
-      "stars": 1109,
-      "language": "Python",
-      "pushed_at": "2026-12-15",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
       "slug": "siteone-crawler",
       "name": "Siteone Crawler",
       "url": "https://github.com/janreges/siteone-crawler",
@@ -1863,13 +2008,16 @@
       ],
       "github": "https://github.com/janreges/siteone-crawler",
       "license": "MIT",
-      "stars": 1059,
+      "stars": 1072,
       "language": "Rust",
       "pushed_at": "2026-09-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1059,
+      "stars_delta_7d": 13,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "fire-your-seo-agency",
@@ -1885,13 +2033,16 @@
       ],
       "github": "https://github.com/leopard627/fire-your-seo-agency",
       "license": "MIT",
-      "stars": 1046,
+      "stars": 1057,
       "language": "Python",
       "pushed_at": "2026-12-15",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1046,
+      "stars_delta_7d": 11,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "digital-marketing-pro",
@@ -1907,13 +2058,16 @@
       ],
       "github": "https://github.com/indranilbanerjee/digital-marketing-pro",
       "license": "AGPL-3.0",
-      "stars": 1041,
+      "stars": 1053,
       "language": "Python",
-      "pushed_at": "2026-12-02",
+      "pushed_at": "2026-12-22",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1041,
+      "stars_delta_7d": 12,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "mcp-use",
@@ -1922,13 +2076,16 @@
       "description": "An AI-powered content workflow that turns RSS feeds and industry discussions into research-backed, SEO-ready content and Reddit ideas.",
       "category": "open-source-seo",
       "github": "https://github.com/Cappybara12/mcp-use",
-      "stars": 1013,
+      "stars": 1007,
       "language": "Python",
       "pushed_at": "2026-12-01",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 1013,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "seo-ops",
@@ -1952,28 +2109,6 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "chatgpt-seo",
-      "name": "Chatgpt Seo",
-      "url": "https://github.com/AgriciDaniel/chatgpt-seo",
-      "description": "Turn a page, draft, or SEO export into a sourced fix plan inside ChatGPT.",
-      "category": "geo-ai-search",
-      "tags": [
-        "agent-skills",
-        "ai-search",
-        "chatgpt",
-        "chatgpt-plugin"
-      ],
-      "github": "https://github.com/AgriciDaniel/chatgpt-seo",
-      "license": "MIT",
-      "stars": 969,
-      "language": "Python",
-      "pushed_at": "2026-12-15",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
       "slug": "backlink-skills",
       "name": "Backlink Skills",
       "url": "https://github.com/flaqai/backlink_skills",
@@ -1987,13 +2122,41 @@
       ],
       "github": "https://github.com/flaqai/backlink_skills",
       "license": "MIT",
-      "stars": 963,
+      "stars": 978,
       "language": "Python",
-      "pushed_at": "2026-12-16",
+      "pushed_at": "2026-12-28",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 963,
+      "stars_delta_7d": 15,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "chatgpt-seo",
+      "name": "Chatgpt Seo",
+      "url": "https://github.com/AgriciDaniel/chatgpt-seo",
+      "description": "Turn a page, draft, or SEO export into a sourced fix plan inside ChatGPT.",
+      "category": "geo-ai-search",
+      "tags": [
+        "agent-skills",
+        "ai-search",
+        "chatgpt",
+        "chatgpt-plugin"
+      ],
+      "github": "https://github.com/AgriciDaniel/chatgpt-seo",
+      "license": "MIT",
+      "stars": 973,
+      "language": "Python",
+      "pushed_at": "2026-12-23",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 969,
+      "stars_delta_7d": 4,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "libsurvive",
@@ -2015,7 +2178,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "caldrin-search-oss",
@@ -2031,13 +2195,16 @@
       ],
       "github": "https://github.com/ankurmans/caldrin-search-oss",
       "license": "AGPL-3.0",
-      "stars": 940,
+      "stars": 939,
       "language": "TypeScript",
       "pushed_at": "2026-12-03",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 940,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "llms-txt-hub",
@@ -2094,7 +2261,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "elmo",
@@ -2132,13 +2300,41 @@
       ],
       "github": "https://github.com/StJudeWasHere/seonaut",
       "license": "MIT",
-      "stars": 891,
+      "stars": 901,
       "language": "Go",
       "pushed_at": "2026-10-08",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 891,
+      "stars_delta_7d": 10,
+      "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "affiliate-skills",
+      "name": "Affiliate Skills",
+      "url": "https://github.com/Affitor/affiliate-skills",
+      "description": "50 AI agent skills for affiliate marketing. Research trending content, write data-backed posts, generate infographics, build landing pages, deploy — full flywheel with social intelligence. Works with Claude Code, Pi,...",
+      "category": "geo-ai-search",
+      "tags": [
+        "affiliate-marketing",
+        "agent-skills",
+        "ai",
+        "ai-agents"
+      ],
+      "github": "https://github.com/Affitor/affiliate-skills",
+      "license": "MIT",
+      "stars": 882,
+      "language": "HTML",
+      "pushed_at": "2026-10-19",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": false,
+      "agent": "curated-seed",
+      "added_at": "2026-12-19",
+      "stars_prev": 865,
+      "stars_delta_7d": 17,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "laravel-seo",
@@ -2148,13 +2344,16 @@
       "category": "other",
       "github": "https://github.com/ralphjsmit/laravel-seo",
       "license": "MIT",
-      "stars": 873,
+      "stars": 872,
       "language": "PHP",
       "pushed_at": "2026-10-05",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 873,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "nuxt-booster",
@@ -2179,28 +2378,6 @@
       "added_at": "2026-12-19"
     },
     {
-      "slug": "affiliate-skills",
-      "name": "Affiliate Skills",
-      "url": "https://github.com/Affitor/affiliate-skills",
-      "description": "50 AI agent skills for affiliate marketing. Research trending content, write data-backed posts, generate infographics, build landing pages, deploy — full flywheel with social intelligence. Works with Claude Code, Pi,...",
-      "category": "geo-ai-search",
-      "tags": [
-        "affiliate-marketing",
-        "agent-skills",
-        "ai",
-        "ai-agents"
-      ],
-      "github": "https://github.com/Affitor/affiliate-skills",
-      "license": "MIT",
-      "stars": 865,
-      "language": "HTML",
-      "pushed_at": "2026-10-19",
-      "submitted_by": "buttercannfly",
-      "submitted_by_ai": false,
-      "agent": "curated-seed",
-      "added_at": "2026-12-19"
-    },
-    {
       "slug": "geolook",
       "name": "geolook",
       "url": "https://github.com/aigclink/geolook",
@@ -2214,13 +2391,16 @@
       ],
       "github": "https://github.com/aigclink/geolook",
       "license": "MIT",
-      "stars": 854,
+      "stars": 861,
       "language": "Python",
       "pushed_at": "2026-08-10",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 854,
+      "stars_delta_7d": 7,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "gwern-net",
@@ -2279,13 +2459,16 @@
       ],
       "github": "https://github.com/imbhargav5/nextbase-nextjs-supabase-starter",
       "license": "MIT",
-      "stars": 831,
+      "stars": 830,
       "language": "TypeScript",
       "pushed_at": "2026-10-02",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 831,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "opensource-lighthouse",
@@ -2315,13 +2498,16 @@
       "category": "other",
       "github": "https://github.com/naver-ai/seoul-world-model",
       "license": "Apache-2.0",
-      "stars": 793,
+      "stars": 795,
       "language": "Python",
       "pushed_at": "2026-11-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 793,
+      "stars_delta_7d": 2,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "openclaudia-skills",
@@ -2337,13 +2523,16 @@
       ],
       "github": "https://github.com/OpenClaudia/openclaudia-skills",
       "license": "MIT",
-      "stars": 777,
+      "stars": 782,
       "language": "JavaScript",
-      "pushed_at": "2026-12-01",
+      "pushed_at": "2026-12-27",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 777,
+      "stars_delta_7d": 5,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "crawlseo",
@@ -2409,7 +2598,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "elm-pages",
@@ -2431,7 +2621,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "statamic-peak",
@@ -2453,7 +2644,8 @@
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "google-trends-for-agent",
@@ -2573,13 +2765,16 @@
       "category": "backlinks-pr-directories",
       "github": "https://github.com/iamrohithrnair/emeraldian",
       "license": "GPL-3.0",
-      "stars": 600,
+      "stars": 606,
       "language": "Rust",
-      "pushed_at": "2026-10-30",
+      "pushed_at": "2026-12-24",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 600,
+      "stars_delta_7d": 6,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "saas-growth-agents",
@@ -2595,13 +2790,16 @@
       ],
       "github": "https://github.com/Pluviobyte/saas-growth-agents",
       "license": "MIT",
-      "stars": 591,
+      "stars": 597,
       "language": "Python",
       "pushed_at": "2026-11-10",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 591,
+      "stars_delta_7d": 6,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "qiaomu-seo",
@@ -2611,13 +2809,16 @@
       "category": "technical-seo-audits",
       "github": "https://github.com/joeseesun/qiaomu-seo",
       "license": "MIT",
-      "stars": 488,
+      "stars": 490,
       "language": "Python",
       "pushed_at": "2026-08-03",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 488,
+      "stars_delta_7d": 2,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "seo-monster",
@@ -2633,13 +2834,16 @@
       ],
       "github": "https://github.com/avansaber/seo-monster",
       "license": "MIT",
-      "stars": 485,
+      "stars": 488,
       "language": "Python",
       "pushed_at": "2026-11-18",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 485,
+      "stars_delta_7d": 3,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "vulpea",
@@ -2698,12 +2902,15 @@
       ],
       "github": "https://github.com/s87343472/backlink-pilot",
       "license": "MIT",
-      "stars": 454,
+      "stars": 460,
       "pushed_at": "2026-10-29",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 454,
+      "stars_delta_7d": 6,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "rare-big-deal",
@@ -2740,13 +2947,16 @@
       ],
       "github": "https://github.com/kennyzir/7deer_skills",
       "license": "MIT",
-      "stars": 350,
+      "stars": 353,
       "language": "Python",
       "pushed_at": "2026-09-29",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 350,
+      "stars_delta_7d": 3,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "search-console-mcp",
@@ -2784,13 +2994,16 @@
       ],
       "github": "https://github.com/beyondtahir/beyondseo",
       "license": "MIT",
-      "stars": 296,
+      "stars": 311,
       "language": "Python",
       "pushed_at": "2026-12-16",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 296,
+      "stars_delta_7d": 15,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "mcp-server-gsc",
@@ -2800,13 +3013,16 @@
       "category": "rank-tracking-analytics",
       "github": "https://github.com/ahonn/mcp-server-gsc",
       "license": "MIT",
-      "stars": 296,
+      "stars": 298,
       "language": "TypeScript",
       "pushed_at": "2026-11-24",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 296,
+      "stars_delta_7d": 2,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "seo-skills-ryze-ai-adgent",
@@ -2816,13 +3032,16 @@
       "category": "technical-seo-audits",
       "github": "https://github.com/Ryze-AI-Adgent/seo-skills",
       "license": "MIT",
-      "stars": 282,
+      "stars": 280,
       "language": "Python",
       "pushed_at": "2026-12-03",
       "submitted_by": "buttercannfly",
       "submitted_by_ai": false,
       "agent": "curated-seed",
-      "added_at": "2026-12-19"
+      "added_at": "2026-12-19",
+      "stars_prev": 282,
+      "stars_delta_7d": 0,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "asobeast",
@@ -2864,7 +3083,8 @@
       "agent": "claude-code",
       "added_at": "2026-12-25",
       "pushed_at": "2026-12-25",
-      "stars": 2
+      "stars": 2,
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "ai-visibility-tracker",
@@ -2881,7 +3101,8 @@
       "affiliation": true,
       "submitted_by": "richexplorer",
       "submitted_by_ai": false,
-      "added_at": "2026-12-23"
+      "added_at": "2026-12-23",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "aihuntlist",
@@ -2899,7 +3120,8 @@
       "submitted_by": "ShawnHacks",
       "submitted_by_ai": true,
       "agent": "opencode",
-      "added_at": "2026-12-25"
+      "added_at": "2026-12-25",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "aitrustlist",
@@ -2917,7 +3139,8 @@
       "submitted_by": "ShawnHacks",
       "submitted_by_ai": true,
       "agent": "opencode",
-      "added_at": "2026-12-25"
+      "added_at": "2026-12-25",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "enfect-redirect-checker",
@@ -2934,7 +3157,8 @@
       "submitted_by": "w2816771",
       "submitted_by_ai": true,
       "agent": "codex",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "enfect-sitemap-extractor",
@@ -2951,7 +3175,8 @@
       "submitted_by": "w2816771",
       "submitted_by_ai": true,
       "agent": "codex",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "fenn-sh",
@@ -2968,7 +3193,8 @@
       "affiliation": true,
       "submitted_by": "richexplorer",
       "submitted_by_ai": false,
-      "added_at": "2026-12-23"
+      "added_at": "2026-12-23",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "indexa",
@@ -2985,7 +3211,8 @@
       "affiliation": true,
       "submitted_by": "richexplorer",
       "submitted_by_ai": false,
-      "added_at": "2026-12-23"
+      "added_at": "2026-12-23",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "spokesx-video-chapters-og-social-card-generator",
@@ -3002,7 +3229,8 @@
       "submitted_by": "LanternW",
       "submitted_by_ai": true,
       "agent": "antigravity",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "spokesx-video-embed-facade-cwv-generator",
@@ -3019,7 +3247,8 @@
       "submitted_by": "LanternW",
       "submitted_by_ai": true,
       "agent": "antigravity",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "spokesx-video-seo-schema-generator",
@@ -3038,7 +3267,8 @@
       "submitted_by": "LanternW",
       "submitted_by_ai": true,
       "agent": "antigravity",
-      "added_at": "2026-12-22"
+      "added_at": "2026-12-22",
+      "checked_at": "2026-12-28"
     },
     {
       "slug": "staila-ai-visibility-checker",
@@ -3057,7 +3287,8 @@
       "submitted_by": "oleger173",
       "submitted_by_ai": true,
       "agent": "claude-code",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "checked_at": "2026-12-28"
     }
   ]
 }

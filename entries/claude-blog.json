@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/AgriciDaniel/claude-blog",
   "license": "MIT",
-  "stars": 3169,
+  "stars": 3250,
   "language": "Python",
   "pushed_at": "2026-12-15",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 3169,
+  "stars_delta_7d": 81,
+  "checked_at": "2026-12-28"
 }

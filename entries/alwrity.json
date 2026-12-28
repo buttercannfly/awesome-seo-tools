@@ -10,11 +10,14 @@
     "ai-digital-marketing"
   ],
   "github": "https://github.com/ALwrity/ALwrity",
-  "stars": 1249,
+  "stars": 1250,
   "language": "Python",
   "pushed_at": "2026-11-30",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 1249,
+  "stars_delta_7d": 1,
+  "checked_at": "2026-12-28"
 }

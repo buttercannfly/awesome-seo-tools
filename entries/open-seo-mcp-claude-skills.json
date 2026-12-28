@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
   "license": "MIT",
-  "stars": 13084,
+  "stars": 13192,
   "language": "Shell",
   "pushed_at": "2026-12-03",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 13084,
+  "stars_delta_7d": 108,
+  "checked_at": "2026-12-28"
 }

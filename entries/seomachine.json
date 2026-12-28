@@ -5,11 +5,14 @@
   "category": "keyword-content-seo",
   "github": "https://github.com/TheCraigHewitt/seomachine",
   "license": "MIT",
-  "stars": 7694,
+  "stars": 7706,
   "language": "Python",
   "pushed_at": "2026-10-23",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 7694,
+  "stars_delta_7d": 12,
+  "checked_at": "2026-12-28"
 }

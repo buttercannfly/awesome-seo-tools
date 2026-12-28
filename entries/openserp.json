@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/karust/openserp",
   "license": "MIT",
-  "stars": 1694,
+  "stars": 1712,
   "language": "Go",
   "pushed_at": "2026-11-25",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 1694,
+  "stars_delta_7d": 18,
+  "checked_at": "2026-12-28"
 }

@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/every-app/open-seo",
   "license": "MIT",
-  "stars": 31091,
+  "stars": 31624,
   "language": "TypeScript",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-24",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 31091,
+  "stars_delta_7d": 533,
+  "checked_at": "2026-12-28"
 }

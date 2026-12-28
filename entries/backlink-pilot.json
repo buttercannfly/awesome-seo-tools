@@ -11,10 +11,13 @@
   ],
   "github": "https://github.com/s87343472/backlink-pilot",
   "license": "MIT",
-  "stars": 454,
+  "stars": 460,
   "pushed_at": "2026-10-29",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 454,
+  "stars_delta_7d": 6,
+  "checked_at": "2026-12-28"
 }

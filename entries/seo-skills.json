@@ -11,10 +11,13 @@
   ],
   "github": "https://github.com/Illyism/seo-skills",
   "license": "MIT",
-  "stars": 2653,
+  "stars": 2721,
   "pushed_at": "2026-12-15",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 2653,
+  "stars_delta_7d": 68,
+  "checked_at": "2026-12-28"
 }

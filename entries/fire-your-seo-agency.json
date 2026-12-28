@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/leopard627/fire-your-seo-agency",
   "license": "MIT",
-  "stars": 1046,
+  "stars": 1057,
   "language": "Python",
   "pushed_at": "2026-12-15",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 1046,
+  "stars_delta_7d": 11,
+  "checked_at": "2026-12-28"
 }

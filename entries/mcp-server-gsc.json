@@ -5,11 +5,14 @@
   "category": "rank-tracking-analytics",
   "github": "https://github.com/ahonn/mcp-server-gsc",
   "license": "MIT",
-  "stars": 296,
+  "stars": 298,
   "language": "TypeScript",
   "pushed_at": "2026-11-24",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 296,
+  "stars_delta_7d": 2,
+  "checked_at": "2026-12-28"
 }

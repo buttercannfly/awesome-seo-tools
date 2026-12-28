@@ -10,11 +10,14 @@
     "marketing"
   ],
   "github": "https://github.com/naxiaoduo/1000UserGuide",
-  "stars": 4184,
+  "stars": 4187,
   "language": "HTML",
   "pushed_at": "2026-11-19",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 4184,
+  "stars_delta_7d": 3,
+  "checked_at": "2026-12-28"
 }

@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/zhuyansen/new-term-radar",
   "license": "MIT",
-  "stars": 2298,
+  "stars": 2311,
   "language": "Python",
   "pushed_at": "2026-12-14",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 2298,
+  "stars_delta_7d": 13,
+  "checked_at": "2026-12-28"
 }

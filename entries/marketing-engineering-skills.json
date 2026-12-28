@@ -10,10 +10,14 @@
     "claude-marketing-skills"
   ],
   "github": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
-  "stars": 10105,
-  "pushed_at": "2026-12-03",
+  "stars": 10246,
+  "pushed_at": "2026-12-23",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 10105,
+  "stars_delta_7d": 141,
+  "checked_at": "2026-12-28",
+  "language": "JavaScript"
 }

@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/onvoyage-ai/gtm-engineer-skills",
   "license": "MIT",
-  "stars": 1388,
+  "stars": 1396,
   "language": "HTML",
   "pushed_at": "2026-10-11",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 1388,
+  "stars_delta_7d": 8,
+  "checked_at": "2026-12-28"
 }

@@ -4,11 +4,14 @@
   "description": "deciduous_tree: Low-contrast Vim color scheme based on Seoul Colors",
   "category": "other",
   "github": "https://github.com/junegunn/seoul256.vim",
-  "stars": 1755,
+  "stars": 1754,
   "language": "Vim Script",
   "pushed_at": "2026-07-15",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 1755,
+  "stars_delta_7d": 0,
+  "checked_at": "2026-12-28"
 }

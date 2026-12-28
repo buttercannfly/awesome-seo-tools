@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/AgriciDaniel/claude-youtube",
   "license": "MIT",
-  "stars": 1109,
+  "stars": 1214,
   "language": "Python",
-  "pushed_at": "2026-12-15",
+  "pushed_at": "2026-12-24",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 1109,
+  "stars_delta_7d": 105,
+  "checked_at": "2026-12-28"
 }

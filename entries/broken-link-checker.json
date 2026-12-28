@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/stevenvachon/broken-link-checker",
   "license": "MIT",
-  "stars": 2081,
+  "stars": 2082,
   "language": "JavaScript",
   "pushed_at": "2026-09-07",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 2081,
+  "stars_delta_7d": 1,
+  "checked_at": "2026-12-28"
 }

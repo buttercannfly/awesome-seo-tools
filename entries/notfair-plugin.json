@@ -11,10 +11,13 @@
   ],
   "github": "https://github.com/nowork-studio/notfair-plugin",
   "license": "MIT",
-  "stars": 4429,
-  "pushed_at": "2026-12-14",
+  "stars": 4457,
+  "pushed_at": "2026-12-24",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 4429,
+  "stars_delta_7d": 28,
+  "checked_at": "2026-12-28"
 }

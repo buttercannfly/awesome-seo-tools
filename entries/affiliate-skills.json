@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/Affitor/affiliate-skills",
   "license": "MIT",
-  "stars": 865,
+  "stars": 882,
   "language": "HTML",
   "pushed_at": "2026-10-19",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 865,
+  "stars_delta_7d": 17,
+  "checked_at": "2026-12-28"
 }

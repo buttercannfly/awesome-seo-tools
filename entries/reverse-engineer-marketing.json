@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/dansugc/reverse-engineer-marketing",
   "license": "MIT",
-  "stars": 1669,
+  "stars": 1727,
   "language": "HTML",
   "pushed_at": "2026-12-14",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 1669,
+  "stars_delta_7d": 58,
+  "checked_at": "2026-12-28"
 }

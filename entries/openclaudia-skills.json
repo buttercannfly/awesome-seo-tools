@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/OpenClaudia/openclaudia-skills",
   "license": "MIT",
-  "stars": 777,
+  "stars": 782,
   "language": "JavaScript",
-  "pushed_at": "2026-12-01",
+  "pushed_at": "2026-12-27",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 777,
+  "stars_delta_7d": 5,
+  "checked_at": "2026-12-28"
 }

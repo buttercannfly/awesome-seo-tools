@@ -5,11 +5,14 @@
   "category": "technical-seo-audits",
   "github": "https://github.com/joeseesun/qiaomu-seo",
   "license": "MIT",
-  "stars": 488,
+  "stars": 490,
   "language": "Python",
   "pushed_at": "2026-08-03",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 488,
+  "stars_delta_7d": 2,
+  "checked_at": "2026-12-28"
 }

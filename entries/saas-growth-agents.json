@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/Pluviobyte/saas-growth-agents",
   "license": "MIT",
-  "stars": 591,
+  "stars": 597,
   "language": "Python",
   "pushed_at": "2026-11-10",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 591,
+  "stars_delta_7d": 6,
+  "checked_at": "2026-12-28"
 }

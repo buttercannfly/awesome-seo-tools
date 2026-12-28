@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/addyosmani/web-quality-skills",
   "license": "MIT",
-  "stars": 3338,
+  "stars": 3376,
   "language": "Shell",
   "pushed_at": "2026-08-24",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 3338,
+  "stars_delta_7d": 38,
+  "checked_at": "2026-12-28"
 }

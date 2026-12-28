@@ -9,11 +9,14 @@
   ],
   "github": "https://github.com/jonasmerlin/astro-seo",
   "license": "MIT",
-  "stars": 1429,
+  "stars": 1431,
   "language": "Astro",
   "pushed_at": "2026-08-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 1429,
+  "stars_delta_7d": 2,
+  "checked_at": "2026-12-28"
 }

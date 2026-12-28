@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/SelmiAbderrahim/rankme.fast",
   "license": "AGPL-3.0",
-  "stars": 1113,
+  "stars": 1157,
   "language": "TypeScript",
   "pushed_at": "2026-10-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 1113,
+  "stars_delta_7d": 44,
+  "checked_at": "2026-12-28"
 }

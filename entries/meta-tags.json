@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/kpumuk/meta-tags",
   "license": "MIT",
-  "stars": 2804,
+  "stars": 2806,
   "language": "Ruby",
-  "pushed_at": "2026-12-16",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 2804,
+  "stars_delta_7d": 2,
+  "checked_at": "2026-12-28"
 }
