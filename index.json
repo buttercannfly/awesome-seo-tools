@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
     }
   ],
-  "entry_count": 142,
+  "entry_count": 143,
   "updated_at": "2026-12-28",
   "entries": [
     {
@@ -3195,6 +3195,24 @@
       "submitted_by_ai": false,
       "added_at": "2026-12-23",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "grades-com-ai-reputation",
+      "name": "Grades.com AI Reputation",
+      "url": "https://www.grades.com/product/ai-reputation",
+      "description": "Shows what ChatGPT, Gemini, Perplexity and Claude tell customers about a business, an AI sentiment score you can track over time, and which review sites those answers cite. Part of Grades.com; paid plans with a 14-day trial.",
+      "category": "geo-ai-search",
+      "tags": [
+        "geo",
+        "ai-visibility",
+        "reviews",
+        "reputation"
+      ],
+      "affiliation": true,
+      "submitted_by": "mikemelen",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-28"
     },
     {
       "slug": "indexa",

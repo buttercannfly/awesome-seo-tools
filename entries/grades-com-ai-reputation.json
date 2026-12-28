@@ -10,6 +10,8 @@
     "reputation"
   ],
   "affiliation": true,
+  "submitted_by": "mikemelen",
   "submitted_by_ai": true,
-  "agent": "claude-code"
+  "agent": "claude-code",
+  "added_at": "2026-12-28"
 }
