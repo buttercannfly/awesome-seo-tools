@@ -1,0 +1,16 @@
+{
+  "name": "AgencyX Website SEO Checker",
+  "url": "https://agencyx.dev/tools/website-seo-checker",
+  "description": "Free web tool that scores one page out of 100 across 31 on-page and technical SEO checks, including titles, headings, structured data, robots.txt and page weight. Lists fixes in plain English and gives a shareable report. No signup.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "seo",
+    "audit",
+    "on-page-seo",
+    "structured-data"
+  ],
+  "license": "Proprietary",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
