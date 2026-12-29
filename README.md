@@ -1,6 +1,6 @@
 # 📈 Awesome SEO Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-143-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-144-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-seo-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-seo-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/seo-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`143` active · `131` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`144` active · `131` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -40,18 +40,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/seo-tools/feed.xml))
 
+- [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) — Free web tool that scores one page out of 100 across 31 on-page and technical SEO checks, including titles, headings, structured data, robots.txt and page weight. Lists fixes in plain English and gives a shareable report. No signup. — `Proprietary` · `2026-12-29` · `#seo` `#audit` `#on-page-seo`
 - [Grades.com AI Reputation](https://www.grades.com/product/ai-reputation) — Shows what ChatGPT, Gemini, Perplexity and Claude tell customers about a business, an AI sentiment score you can track over time, and which review sites those answers cite. Part of Grades.com; paid plans with a 14-day trial. — `2026-12-28` · `#geo` `#ai-visibility` `#reviews`
 - [GSC PAP](https://gscpap.com/) — Hosted MCP server and six SEO skills for your own Google Search Console, GA4 and Bing data, with history kept past 16 months. Hosted server is closed source; plugin and skills are MIT. — `★2` · `MIT` · [GitHub](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) · `2026-12-25` · `#search-console` `#ga4` `#mcp`
 - [AIHuntList](https://aihuntlist.com/) — AIHuntList is a free AI product discovery platform for browsing tools by category, tag and use case. Every listing is checked by an editor for accuracy, category fit and pricing before it is published. — `2026-12-25` · `#ai-directory` `#backlinks` `#ai-search`
 - [AITrustList](https://aitrustlist.com/) — AITrustList is a free, public AI software directory that ranks tools by estimated monthly visits and growth instead of upvotes, with named-editor reviews and a last-verified date on every listing. — `2026-12-25` · `#ai-directory` `#backlinks` `#ai-search`
 - [Enfect Redirect Checker](https://www.enfect.com/url-tools/redirect-detector) — Traces HTTP redirects one hop at a time, shows the status code at each step, and flags loops before users open the destination. — `2026-12-24` · `#redirects` `#http` `#technical-seo`
-- [Enfect Sitemap Extractor](https://www.enfect.com/url-tools/sitemap-extractor) — Extracts URLs from XML sitemaps and sitemap indexes, optionally checks their HTTP status codes, and exports the results as CSV. — `2026-12-24` · `#sitemap` `#xml` `#csv`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Technical SEO & Site Audits (50)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (40)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (10)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (11)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (7)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (10)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
+[Technical SEO & Site Audits (51)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (40)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (10)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (11)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (7)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (10)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
 
 ---
 
@@ -106,6 +106,7 @@
 - [Page Speed.Dev](https://github.com/danielroe/page-speed.dev) — See and share Core Web Vitals and PageSpeed Insights results simply and easily. — `★473` · `Vue` · `MIT` · `#core-web-vitals` `#pagespeed` `#performance`
 - [7deer Skills](https://github.com/kennyzir/7deer_skills) — Composable, auditable Agent Skills for building Roblox game sites—from opportunity and keyword research to content, SEO, updates, and backlinks. — `★353` · `+3 ★/7d` · `Python` · `MIT` · `#agent-skills` `#ai-agents` `#backlinks`
 - [Seo Skills](https://github.com/Ryze-AI-Adgent/seo-skills) — Claude skills for Google Search Console audits, traffic drops, indexing, and keyword research, with optional Ryze AI access. — `★280` · `Python` · `MIT`
+- [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) — Free web tool that scores one page out of 100 across 31 on-page and technical SEO checks, including titles, headings, structured data, robots.txt and page weight. Lists fixes in plain English and gives a shareable report. No signup. — `Proprietary` · `#seo` `#audit` `#on-page-seo`
 - [Enfect Redirect Checker](https://www.enfect.com/url-tools/redirect-detector) — Traces HTTP redirects one hop at a time, shows the status code at each step, and flags loops before users open the destination. — `#redirects` `#http` `#technical-seo`
 - [Enfect Sitemap Extractor](https://www.enfect.com/url-tools/sitemap-extractor) — Extracts URLs from XML sitemaps and sitemap indexes, optionally checks their HTTP status codes, and exports the results as CSV. — `#sitemap` `#xml` `#csv`
 - [Indexa](https://indexa.richexplorer.com/) — Desktop app for Mac and Windows that checks a sitemap daily and submits new and changed URLs to IndexNow engines such as Bing, Yandex, Naver and Seznam, and to Google's Indexing API for eligible job and livestream pages. — `#indexnow` `#indexing` `#sitemap`
@@ -295,4 +296,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **143** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **144** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_

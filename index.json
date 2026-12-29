@@ -111,8 +111,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
     }
   ],
-  "entry_count": 143,
-  "updated_at": "2026-12-28",
+  "entry_count": 144,
+  "updated_at": "2026-12-29",
   "entries": [
     {
       "slug": "marketingskills",
@@ -3085,6 +3085,25 @@
       "pushed_at": "2026-12-25",
       "stars": 2,
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "agencyx-website-seo-checker",
+      "name": "AgencyX Website SEO Checker",
+      "url": "https://agencyx.dev/tools/website-seo-checker",
+      "description": "Free web tool that scores one page out of 100 across 31 on-page and technical SEO checks, including titles, headings, structured data, robots.txt and page weight. Lists fixes in plain English and gives a shareable report. No signup.",
+      "category": "technical-seo-audits",
+      "tags": [
+        "seo",
+        "audit",
+        "on-page-seo",
+        "structured-data"
+      ],
+      "license": "Proprietary",
+      "affiliation": true,
+      "submitted_by": "kb-innovibe",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-29"
     },
     {
       "slug": "ai-visibility-tracker",
