@@ -1,0 +1,17 @@
+{
+  "name": "CiteGuild",
+  "url": "https://citeguild.com/",
+  "description": "Finds relevant articles across sitemap-indexed sites for writing agents via MCP or REST API, and suggests links within and across sites for published articles. Editors choose what to publish. Hosted access has a waitlist; self-hostable.",
+  "category": "keyword-content-seo",
+  "tags": [
+    "mcp",
+    "internal-linking",
+    "content",
+    "citations"
+  ],
+  "github": "https://github.com/LVTD-LLC/citeguild",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "openclaw"
+}
