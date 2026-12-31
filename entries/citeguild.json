@@ -12,6 +12,11 @@
   "github": "https://github.com/LVTD-LLC/citeguild",
   "license": "MIT",
   "affiliation": true,
+  "submitted_by": "gregagi",
   "submitted_by_ai": true,
-  "agent": "openclaw"
+  "agent": "openclaw",
+  "added_at": "2026-12-31",
+  "pushed_at": "2026-12-31",
+  "stars": 1,
+  "language": "Python"
 }
