@@ -1,6 +1,6 @@
 # 📈 Awesome SEO Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-148-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-149-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-seo-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-seo-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/seo-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`148` active · `133` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`149` active · `134` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -40,18 +40,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/seo-tools/feed.xml))
 
+- [Orkas (SeoGeoAgent)](https://github.com/Orkas-AI/Orkas) — Audit a website or repository for technical SEO and AI-search visibility with Orkas’s built-in SeoGeoAgent, then review prioritized fixes in the open-source desktop workspace. — `★5.6k` · `JavaScript` · `MIT` · `2027-01-01` · `#seo` `#geo` `#audit`
 - [ai-crawler-check](https://github.com/everlasting-data-labs/ai-crawler-check) — Zero-dependency MIT Python CLI to audit robots.txt AI crawlers, validate /llms.txt (llmstxt.org), and measure HTML-to-Markdown token bloat in CI with SARIF 2.1.0. — `★0` · `Python` · `MIT` · `2027-01-01` · `#llms-txt` `#robots-txt` `#cli`
 - [Everlasting AI Crawler &amp; llms.txt Readiness Inspector](https://tools.cuhuuhoang.com/ai-crawler-readiness) — Live edge auditor for robots.txt AI-crawler access (GPTBot, ClaudeBot, PerplexityBot), llmstxt.org validation, and HTML-to-Markdown token bloat. — `2027-01-01` · `#llms-txt` `#robots-txt` `#ai-crawlers`
 - [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) — Query sessions and conversions by traffic source from GA4 data connected to an Improvado workspace. The hosted MCP uses OAuth and requires an Improvado account. — `2027-01-01` · `#ga4` `#web-analytics` `#mcp`
 - [CiteGuild](https://citeguild.com/) — Finds relevant articles across sitemap-indexed sites for writing agents via MCP or REST API, and suggests links within and across sites for published articles. Editors choose what to publish. Hosted access has a waitlist; self-hostable. — `★1` · `Python` · `MIT` · [GitHub](https://github.com/LVTD-LLC/citeguild) · `2026-12-31` · `#mcp` `#internal-linking` `#content`
 - [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) — Free web tool that scores one page out of 100 across 31 on-page and technical SEO checks, including titles, headings, structured data, robots.txt and page weight. Lists fixes in plain English and gives a shareable report. No signup. — `Proprietary` · `2026-12-29` · `#seo` `#audit` `#on-page-seo`
-- [Grades.com AI Reputation](https://www.grades.com/product/ai-reputation) — Shows what ChatGPT, Gemini, Perplexity and Claude tell customers about a business, an AI sentiment score you can track over time, and which review sites those answers cite. Part of Grades.com; paid plans with a 14-day trial. — `2026-12-28` · `#geo` `#ai-visibility` `#reviews`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Technical SEO & Site Audits (51)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (41)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (11)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (12)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (7)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (11)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
+[Technical SEO & Site Audits (52)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (41)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (11)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (12)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (7)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (11)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
 
 ---
 
@@ -65,6 +65,7 @@
 - [Google Lighthouse](https://github.com/GoogleChrome/lighthouse) — Automated auditing tool for web page performance, accessibility, best practices, and technical SEO checks. — `★31.4k` · `JavaScript` · `Apache-2.0` · `#seo` `#cwv` `#audit`
 - [Next Seo](https://github.com/garmeeh/next-seo) — Next SEO is a plug in that makes managing your SEO easier in Next.js projects. — `★8.6k` · `+7 ★/7d` · `TypeScript` · `MIT` · `#hacktoberfest` `#hacktoberfest-accepted` `#json-ld`
 - [Lighthouse Ci](https://github.com/GoogleChrome/lighthouse-ci) — Automate running Lighthouse for every commit, viewing the changes, and preventing regressions — `★7.2k` · `JavaScript` · `Apache-2.0` · `#lighthouse` `#webperf`
+- [Orkas (SeoGeoAgent)](https://github.com/Orkas-AI/Orkas) — Audit a website or repository for technical SEO and AI-search visibility with Orkas’s built-in SeoGeoAgent, then review prioritized fixes in the open-source desktop workspace. — `★5.6k` · `JavaScript` · `MIT` · `#seo` `#geo` `#audit`
 - [aimeos](https://github.com/aimeos/aimeos) — Integrated online shop based on Laravel and the Aimeos e-commerce framework for ultra-fast online shops, scalable marketplaces, complex B2B applications and #gigacommerce — `★5.5k` · `JavaScript` · `MIT` · `#aimeos` `#b2b` `#cart`
 - [Unlighthouse](https://github.com/harlan-zw/unlighthouse) — Open-source CLI and web UI that crawls and scans entire websites with Google Lighthouse for technical SEO. — `★5k` · `TypeScript` · `MIT` · `#seo` `#crawler` `#lighthouse`
 - [lighthouse](https://github.com/sigp/lighthouse) — Ethereum consensus client in Rust — `★3.5k` · `Rust` · `Apache-2.0` · `#eth2` `#ethereum` `#proof-of-stake`
@@ -300,4 +301,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **148** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **149** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_

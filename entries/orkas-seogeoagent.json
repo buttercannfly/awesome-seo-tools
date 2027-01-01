@@ -1,0 +1,21 @@
+{
+  "name": "Orkas (SeoGeoAgent)",
+  "url": "https://github.com/Orkas-AI/Orkas",
+  "description": "Audit a website or repository for technical SEO and AI-search visibility with Orkas’s built-in SeoGeoAgent, then review prioritized fixes in the open-source desktop workspace.",
+  "category": "technical-seo-audits",
+  "tags": [
+    "seo",
+    "geo",
+    "audit"
+  ],
+  "github": "https://github.com/Orkas-AI/Orkas",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by": "BlueSkyID666",
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2027-01-01",
+  "pushed_at": "2026-12-31",
+  "stars": 5595,
+  "language": "JavaScript"
+}
