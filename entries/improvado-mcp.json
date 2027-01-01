@@ -3,8 +3,14 @@
   "url": "https://improvado.io/docs-section-topic/improvado-mcp",
   "description": "Query sessions and conversions by traffic source from GA4 data connected to an Improvado workspace. The hosted MCP uses OAuth and requires an Improvado account.",
   "category": "rank-tracking-analytics",
-  "tags": ["ga4", "web-analytics", "mcp"],
+  "tags": [
+    "ga4",
+    "web-analytics",
+    "mcp"
+  ],
   "affiliation": true,
+  "submitted_by": "kommaks-i",
   "submitted_by_ai": true,
-  "agent": "codex"
+  "agent": "codex",
+  "added_at": "2027-01-01"
 }
