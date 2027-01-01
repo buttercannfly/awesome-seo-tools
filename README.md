@@ -1,6 +1,6 @@
 # 📈 Awesome SEO Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-146-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-147-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-seo-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-seo-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/seo-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`146` active · `132` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`147` active · `133` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -40,18 +40,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/seo-tools/feed.xml))
 
+- [ai-crawler-check](https://github.com/everlasting-data-labs/ai-crawler-check) — Zero-dependency MIT Python CLI to audit robots.txt AI crawlers, validate /llms.txt (llmstxt.org), and measure HTML-to-Markdown token bloat in CI with SARIF 2.1.0. — `★0` · `Python` · `MIT` · `2027-01-01` · `#llms-txt` `#robots-txt` `#cli`
 - [Everlasting AI Crawler &amp; llms.txt Readiness Inspector](https://tools.cuhuuhoang.com/ai-crawler-readiness) — Live edge auditor for robots.txt AI-crawler access (GPTBot, ClaudeBot, PerplexityBot), llmstxt.org validation, and HTML-to-Markdown token bloat. — `2027-01-01` · `#llms-txt` `#robots-txt` `#ai-crawlers`
 - [CiteGuild](https://citeguild.com/) — Finds relevant articles across sitemap-indexed sites for writing agents via MCP or REST API, and suggests links within and across sites for published articles. Editors choose what to publish. Hosted access has a waitlist; self-hostable. — `★1` · `Python` · `MIT` · [GitHub](https://github.com/LVTD-LLC/citeguild) · `2026-12-31` · `#mcp` `#internal-linking` `#content`
 - [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) — Free web tool that scores one page out of 100 across 31 on-page and technical SEO checks, including titles, headings, structured data, robots.txt and page weight. Lists fixes in plain English and gives a shareable report. No signup. — `Proprietary` · `2026-12-29` · `#seo` `#audit` `#on-page-seo`
 - [Grades.com AI Reputation](https://www.grades.com/product/ai-reputation) — Shows what ChatGPT, Gemini, Perplexity and Claude tell customers about a business, an AI sentiment score you can track over time, and which review sites those answers cite. Part of Grades.com; paid plans with a 14-day trial. — `2026-12-28` · `#geo` `#ai-visibility` `#reviews`
 - [GSC PAP](https://gscpap.com/) — Hosted MCP server and six SEO skills for your own Google Search Console, GA4 and Bing data, with history kept past 16 months. Hosted server is closed source; plugin and skills are MIT. — `★2` · `MIT` · [GitHub](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) · `2026-12-25` · `#search-console` `#ga4` `#mcp`
-- [AIHuntList](https://aihuntlist.com/) — AIHuntList is a free AI product discovery platform for browsing tools by category, tag and use case. Every listing is checked by an editor for accuracy, category fit and pricing before it is published. — `2026-12-25` · `#ai-directory` `#backlinks` `#ai-search`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Technical SEO & Site Audits (51)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (41)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (11)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (11)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (7)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (10)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
+[Technical SEO & Site Audits (51)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (41)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (11)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (11)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (7)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (11)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
 
 ---
 
@@ -212,6 +212,7 @@
 - [Prerender Node](https://github.com/prerender/prerender-node) — Express middleware for prerendering javascript-rendered pages on the fly for SEO — `★924` · `JavaScript`
 - [slickstack](https://github.com/littlebizzy/slickstack) — Lightning-fast WordPress on Nginx — `★702` · `Shell` · `GPL-3.0` · `#bash` `#certbot` `#cloudflare`
 - [Google Trends For Agent](https://github.com/meka-im/google-trends-for-agent) — Open-source (MIT) pytrends alternative for AI agents, CLI &amp; MCP — calibrated daily search volume via 59 Google Ads anchors — `★696` · `TypeScript` · `MIT` · `#ai-agents` `#apify` `#cli`
+- [ai-crawler-check](https://github.com/everlasting-data-labs/ai-crawler-check) — Zero-dependency MIT Python CLI to audit robots.txt AI crawlers, validate /llms.txt (llmstxt.org), and measure HTML-to-Markdown token bloat in CI with SARIF 2.1.0. — `★0` · `Python` · `MIT` · `#llms-txt` `#robots-txt` `#cli`
 
 ### Other SEO & Growth Tools
 
@@ -298,4 +299,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **146** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **147** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_

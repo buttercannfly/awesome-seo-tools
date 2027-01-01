@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
     }
   ],
-  "entry_count": 146,
+  "entry_count": 147,
   "updated_at": "2027-01-01",
   "entries": [
     {
@@ -3107,6 +3107,30 @@
       "added_at": "2026-12-31",
       "pushed_at": "2026-12-31",
       "stars": 1,
+      "language": "Python"
+    },
+    {
+      "slug": "everlasting-ai-crawler-check",
+      "name": "ai-crawler-check",
+      "url": "https://github.com/everlasting-data-labs/ai-crawler-check",
+      "description": "Zero-dependency MIT Python CLI to audit robots.txt AI crawlers, validate /llms.txt (llmstxt.org), and measure HTML-to-Markdown token bloat in CI with SARIF 2.1.0.",
+      "category": "open-source-seo",
+      "tags": [
+        "llms-txt",
+        "robots-txt",
+        "cli",
+        "sarif",
+        "geo"
+      ],
+      "github": "https://github.com/everlasting-data-labs/ai-crawler-check",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "cuhuuhoang",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2027-01-01",
+      "pushed_at": "2027-01-01",
+      "stars": 0,
       "language": "Python"
     },
     {
