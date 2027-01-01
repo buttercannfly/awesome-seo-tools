@@ -1,0 +1,10 @@
+{
+  "name": "Everlasting AI Crawler & llms.txt Readiness Inspector",
+  "url": "https://tools.cuhuuhoang.com/ai-crawler-readiness",
+  "description": "Live edge auditor for robots.txt AI-crawler access (GPTBot, ClaudeBot, PerplexityBot), llmstxt.org validation, and HTML-to-Markdown token bloat.",
+  "category": "geo-ai-search",
+  "tags": ["llms-txt", "robots-txt", "ai-crawlers", "geo", "technical-seo"],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}
