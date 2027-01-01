@@ -1,6 +1,6 @@
 # 📈 Awesome SEO Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-145-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-146-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-seo-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-seo-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/seo-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`145` active · `132` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`146` active · `132` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -40,18 +40,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/seo-tools/feed.xml))
 
+- [Everlasting AI Crawler &amp; llms.txt Readiness Inspector](https://tools.cuhuuhoang.com/ai-crawler-readiness) — Live edge auditor for robots.txt AI-crawler access (GPTBot, ClaudeBot, PerplexityBot), llmstxt.org validation, and HTML-to-Markdown token bloat. — `2027-01-01` · `#llms-txt` `#robots-txt` `#ai-crawlers`
 - [CiteGuild](https://citeguild.com/) — Finds relevant articles across sitemap-indexed sites for writing agents via MCP or REST API, and suggests links within and across sites for published articles. Editors choose what to publish. Hosted access has a waitlist; self-hostable. — `★1` · `Python` · `MIT` · [GitHub](https://github.com/LVTD-LLC/citeguild) · `2026-12-31` · `#mcp` `#internal-linking` `#content`
 - [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) — Free web tool that scores one page out of 100 across 31 on-page and technical SEO checks, including titles, headings, structured data, robots.txt and page weight. Lists fixes in plain English and gives a shareable report. No signup. — `Proprietary` · `2026-12-29` · `#seo` `#audit` `#on-page-seo`
 - [Grades.com AI Reputation](https://www.grades.com/product/ai-reputation) — Shows what ChatGPT, Gemini, Perplexity and Claude tell customers about a business, an AI sentiment score you can track over time, and which review sites those answers cite. Part of Grades.com; paid plans with a 14-day trial. — `2026-12-28` · `#geo` `#ai-visibility` `#reviews`
 - [GSC PAP](https://gscpap.com/) — Hosted MCP server and six SEO skills for your own Google Search Console, GA4 and Bing data, with history kept past 16 months. Hosted server is closed source; plugin and skills are MIT. — `★2` · `MIT` · [GitHub](https://github.com/aliarifsoydas/gsc-pap-claude-plugin) · `2026-12-25` · `#search-console` `#ga4` `#mcp`
 - [AIHuntList](https://aihuntlist.com/) — AIHuntList is a free AI product discovery platform for browsing tools by category, tag and use case. Every listing is checked by an editor for accuracy, category fit and pricing before it is published. — `2026-12-25` · `#ai-directory` `#backlinks` `#ai-search`
-- [AITrustList](https://aitrustlist.com/) — AITrustList is a free, public AI software directory that ranks tools by estimated monthly visits and growth instead of upvotes, with named-editor reviews and a last-verified date on every listing. — `2026-12-25` · `#ai-directory` `#backlinks` `#ai-search`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Technical SEO & Site Audits (51)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (40)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (11)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (11)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (7)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (10)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
+[Technical SEO & Site Audits (51)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (41)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (11)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (11)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (7)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (10)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
 
 ---
 
@@ -152,6 +152,7 @@
 - [Seo Promt Master](https://github.com/umutxyp/Seo-Promt-Master) — Open-source SEO &amp; GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini &amp; Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps,... — `★609` · `JavaScript` · `MIT` · `#ai-agents` `#ai-crawlers` `#ai-search`
 - [beyondseo](https://github.com/beyondtahir/beyondseo) — Your AI SEO house. Audit your website, write useful content, compare competitors and plan backlinks inside your AI assistant. Free and open source. — `★311` · `+15 ★/7d` · `Python` · `MIT` · `#aeo` `#agent-skills` `#ai-agents`
 - [AI Visibility Tracker](https://ai-visibility.richexplorer.com/) — Desktop app for Mac and Windows that measures brand mentions and citations in ChatGPT, Claude, Gemini, Perplexity and Grok through provider APIs with your own keys, with a daily scoreboard and PDF or CSV reports. — `#aeo` `#geo` `#ai-search`
+- [Everlasting AI Crawler &amp; llms.txt Readiness Inspector](https://tools.cuhuuhoang.com/ai-crawler-readiness) — Live edge auditor for robots.txt AI-crawler access (GPTBot, ClaudeBot, PerplexityBot), llmstxt.org validation, and HTML-to-Markdown token bloat. — `#llms-txt` `#robots-txt` `#ai-crawlers`
 - [Fenn.sh](https://fenn.sh/) — AI search visibility tool that audits how AI answer engines see a website, tracks prompts across AI assistants and suggests fixes, with changes queued for a person to approve. — `#aeo` `#geo` `#ai-search`
 - [Grades.com AI Reputation](https://www.grades.com/product/ai-reputation) — Shows what ChatGPT, Gemini, Perplexity and Claude tell customers about a business, an AI sentiment score you can track over time, and which review sites those answers cite. Part of Grades.com; paid plans with a 14-day trial. — `#geo` `#ai-visibility` `#reviews`
 - [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker?utm_source=github-buttercannfly&utm_medium=github&utm_campaign=staila) — Free check that asks ChatGPT, Gemini and Claude five buyer questions for a site's category and shows whether each names the brand and which companies it names instead. Asks for a work email. — `#geo` `#aeo` `#ai-visibility`
@@ -297,4 +298,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **145** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **146** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_

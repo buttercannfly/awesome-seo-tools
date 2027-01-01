@@ -111,8 +111,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
     }
   ],
-  "entry_count": 145,
-  "updated_at": "2026-12-31",
+  "entry_count": 146,
+  "updated_at": "2027-01-01",
   "entries": [
     {
       "slug": "marketingskills",
@@ -3219,6 +3219,25 @@
       "agent": "codex",
       "added_at": "2026-12-24",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "everlasting-ai-crawler-readiness",
+      "name": "Everlasting AI Crawler & llms.txt Readiness Inspector",
+      "url": "https://tools.cuhuuhoang.com/ai-crawler-readiness",
+      "description": "Live edge auditor for robots.txt AI-crawler access (GPTBot, ClaudeBot, PerplexityBot), llmstxt.org validation, and HTML-to-Markdown token bloat.",
+      "category": "geo-ai-search",
+      "tags": [
+        "llms-txt",
+        "robots-txt",
+        "ai-crawlers",
+        "geo",
+        "technical-seo"
+      ],
+      "affiliation": true,
+      "submitted_by": "cuhuuhoang",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2027-01-01"
     },
     {
       "slug": "fenn-sh",
