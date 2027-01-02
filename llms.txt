@@ -34,6 +34,7 @@ technical-seo-audits, geo-ai-search, keyword-content-seo, rank-tracking-analytic
 - https://github.com/buttercannfly/awesome-chrome-extensions — AI Browser Copilots, DevTools, Productivity & Privacy Chrome Extensions
 
 ## Top Active Entries (60 / 150)
+- [EntitySignal llms.txt Validator](https://github.com/torkild-alstad/entitysignal-llms-txt-validator) [★0] (geo-ai-search): Zero-dependency MIT Python CLI and GitHub Action validating /llms.txt, RFC 9309 AI crawler rules, non-JS H1/CSR/JSON-LD, plus starter templates.
 - [marketingskills](https://github.com/coreyhaines31/marketingskills) [★67.1k] (keyword-content-seo): Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 - [Umami](https://github.com/umami-software/umami) [★40.9k] (rank-tracking-analytics): Simple, fast, privacy-focused open-source web analytics platform serving as a lightweight Google Analytics alternative.
 - [Claude Seo](https://github.com/AgriciDaniel/claude-seo) [★37.1k] (geo-ai-search): Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce,...
@@ -93,6 +94,5 @@ technical-seo-audits, geo-ai-search, keyword-content-seo, rank-tracking-analytic
 - [flashlight](https://github.com/bamlab/flashlight) [★1.6k] (technical-seo-audits): ️ Lighthouse for Mobile - audits your app and gives a performance score to your Android apps (native, React Native, Flutter..). Measure performance on CLI, E2E tests, CI...
 - [Aimeos Typo3](https://github.com/aimeos/aimeos-typo3) [★1.6k] (technical-seo-audits): TYPO3 e-commerce extension for ultra fast online shops, scalable marketplaces, complex B2B applications and #gigacommerce
 - [Geo Optimizer Skill](https://github.com/Auriti-Labs/geo-optimizer-skill) [★1.5k] (geo-ai-search): Open-source GEO engine by Auriti Labs, behind GeoReady (geoready.dev): audits how ready a site is for AI answer engines (crawler access, structured data, content, discovery) and samples citations. CLI, Python, MCP.
-- [advertools](https://github.com/eliasdabbas/advertools) [★1.5k] (keyword-content-seo): advertools - online marketing productivity and analysis tools
 
 _(Showing top 60 of 150 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json for the complete catalog.)_

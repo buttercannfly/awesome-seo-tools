@@ -3177,7 +3177,9 @@
       "added_at": "2027-01-02",
       "pushed_at": "2027-01-02",
       "stars": 0,
-      "language": "Python"
+      "language": "Python",
+      "verified_badge": true,
+      "badge_verified_at": "2027-01-02"
     },
     {
       "slug": "agencyx-website-seo-checker",

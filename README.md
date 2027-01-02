@@ -28,6 +28,14 @@
 
 ---
 
+## ⭐ Featured & Verified
+
+> Projects displaying a verified `Live-Verified` badge back to this directory.
+
+- [EntitySignal llms.txt Validator](https://github.com/torkild-alstad/entitysignal-llms-txt-validator) — Zero-dependency MIT Python CLI and GitHub Action validating /llms.txt, RFC 9309 AI crawler rules, non-JS H1/CSR/JSON-LD, plus starter templates. — ✨ `Verified` · `★0` · `Python` · `MIT` · `#llms-txt` `#robots-txt` `#geo`
+
+---
+
 ## 🔥 Rising & Fresh This Week
 
 ### Fastest-Rising (7d Star Velocity)
@@ -40,7 +48,7 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/seo-tools/feed.xml))
 
-- [EntitySignal llms.txt Validator](https://github.com/torkild-alstad/entitysignal-llms-txt-validator) — Zero-dependency MIT Python CLI and GitHub Action validating /llms.txt, RFC 9309 AI crawler rules, non-JS H1/CSR/JSON-LD, plus starter templates. — `★0` · `Python` · `MIT` · `2027-01-02` · `#llms-txt` `#robots-txt` `#geo`
+- [EntitySignal llms.txt Validator](https://github.com/torkild-alstad/entitysignal-llms-txt-validator) — Zero-dependency MIT Python CLI and GitHub Action validating /llms.txt, RFC 9309 AI crawler rules, non-JS H1/CSR/JSON-LD, plus starter templates. — ✨ `Verified` · `★0` · `Python` · `MIT` · `2027-01-02` · `#llms-txt` `#robots-txt` `#geo`
 - [Orkas (SeoGeoAgent)](https://github.com/Orkas-AI/Orkas) — Audit a website or repository for technical SEO and AI-search visibility with Orkas’s built-in SeoGeoAgent, then review prioritized fixes in the open-source desktop workspace. — `★5.6k` · `JavaScript` · `MIT` · `2027-01-01` · `#seo` `#geo` `#audit`
 - [ai-crawler-check](https://github.com/everlasting-data-labs/ai-crawler-check) — Zero-dependency MIT Python CLI to audit robots.txt AI crawlers, validate /llms.txt (llmstxt.org), and measure HTML-to-Markdown token bloat in CI with SARIF 2.1.0. — `★0` · `Python` · `MIT` · `2027-01-01` · `#llms-txt` `#robots-txt` `#cli`
 - [Everlasting AI Crawler &amp; llms.txt Readiness Inspector](https://tools.cuhuuhoang.com/ai-crawler-readiness) — Live edge auditor for robots.txt AI-crawler access (GPTBot, ClaudeBot, PerplexityBot), llmstxt.org validation, and HTML-to-Markdown token bloat. — `2027-01-01` · `#llms-txt` `#robots-txt` `#ai-crawlers`
@@ -116,6 +124,7 @@
 
 ### GEO, AEO & AI Search Optimization
 
+- [EntitySignal llms.txt Validator](https://github.com/torkild-alstad/entitysignal-llms-txt-validator) — Zero-dependency MIT Python CLI and GitHub Action validating /llms.txt, RFC 9309 AI crawler rules, non-JS H1/CSR/JSON-LD, plus starter templates. — ✨ `Verified` · `★0` · `Python` · `MIT` · `#llms-txt` `#robots-txt` `#geo`
 - [Claude Seo](https://github.com/AgriciDaniel/claude-seo) — Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce,... — `★37.1k` · `+868 ★/7d` · `Python` · `MIT` · `#ai` `#ai-seo` `#claude-code`
 - [Open Seo Mcp Claude Skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) — Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector. — `★13.2k` · `+108 ★/7d` · `Shell` · `MIT` · `#ai-seo` `#ai-visibility` `#backlinks`
 - [Geo Seo Claude](https://github.com/zubair-trabzada/geo-seo-claude) — GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports. If... — `★12.4k` · `Python` · `MIT`
@@ -152,7 +161,6 @@
 - [crawlseo](https://github.com/crawlseo/crawlseo) — Open-source, self-hosted SEO dashboard. Search Console and Bing, site crawler and audit, Core Web Vitals, alerts and a read-only MCP server for Claude. Multiple sites, MIT. — `★746` · `TypeScript` · `MIT` · `#backlinks` `#bing-webmaster-tools` `#core-web-vitals`
 - [Seo Promt Master](https://github.com/umutxyp/Seo-Promt-Master) — Open-source SEO &amp; GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini &amp; Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps,... — `★609` · `JavaScript` · `MIT` · `#ai-agents` `#ai-crawlers` `#ai-search`
 - [beyondseo](https://github.com/beyondtahir/beyondseo) — Your AI SEO house. Audit your website, write useful content, compare competitors and plan backlinks inside your AI assistant. Free and open source. — `★311` · `+15 ★/7d` · `Python` · `MIT` · `#aeo` `#agent-skills` `#ai-agents`
-- [EntitySignal llms.txt Validator](https://github.com/torkild-alstad/entitysignal-llms-txt-validator) — Zero-dependency MIT Python CLI and GitHub Action validating /llms.txt, RFC 9309 AI crawler rules, non-JS H1/CSR/JSON-LD, plus starter templates. — `★0` · `Python` · `MIT` · `#llms-txt` `#robots-txt` `#geo`
 - [AI Visibility Tracker](https://ai-visibility.richexplorer.com/) — Desktop app for Mac and Windows that measures brand mentions and citations in ChatGPT, Claude, Gemini, Perplexity and Grok through provider APIs with your own keys, with a daily scoreboard and PDF or CSV reports. — `#aeo` `#geo` `#ai-search`
 - [Everlasting AI Crawler &amp; llms.txt Readiness Inspector](https://tools.cuhuuhoang.com/ai-crawler-readiness) — Live edge auditor for robots.txt AI-crawler access (GPTBot, ClaudeBot, PerplexityBot), llmstxt.org validation, and HTML-to-Markdown token bloat. — `#llms-txt` `#robots-txt` `#ai-crawlers`
 - [Fenn.sh](https://fenn.sh/) — AI search visibility tool that audits how AI answer engines see a website, tracks prompts across AI assistants and suggests fixes, with changes queued for a person to approve. — `#aeo` `#geo` `#ai-search`
