@@ -13,6 +13,11 @@
   "github": "https://github.com/torkild-alstad/entitysignal-llms-txt-validator",
   "license": "MIT",
   "affiliation": true,
+  "submitted_by": "torkild-alstad",
   "submitted_by_ai": true,
-  "agent": "antigravity"
+  "agent": "antigravity",
+  "added_at": "2027-01-02",
+  "pushed_at": "2027-01-02",
+  "stars": 0,
+  "language": "Python"
 }

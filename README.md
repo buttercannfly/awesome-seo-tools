@@ -1,6 +1,6 @@
 # 📈 Awesome SEO Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-149-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-150-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-seo-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-seo-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-seo-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/seo-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/seo-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`149` active · `134` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`150` active · `135` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -40,18 +40,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/seo-tools/feed.xml))
 
+- [EntitySignal llms.txt Validator](https://github.com/torkild-alstad/entitysignal-llms-txt-validator) — Zero-dependency MIT Python CLI and GitHub Action validating /llms.txt, RFC 9309 AI crawler rules, non-JS H1/CSR/JSON-LD, plus starter templates. — `★0` · `Python` · `MIT` · `2027-01-02` · `#llms-txt` `#robots-txt` `#geo`
 - [Orkas (SeoGeoAgent)](https://github.com/Orkas-AI/Orkas) — Audit a website or repository for technical SEO and AI-search visibility with Orkas’s built-in SeoGeoAgent, then review prioritized fixes in the open-source desktop workspace. — `★5.6k` · `JavaScript` · `MIT` · `2027-01-01` · `#seo` `#geo` `#audit`
 - [ai-crawler-check](https://github.com/everlasting-data-labs/ai-crawler-check) — Zero-dependency MIT Python CLI to audit robots.txt AI crawlers, validate /llms.txt (llmstxt.org), and measure HTML-to-Markdown token bloat in CI with SARIF 2.1.0. — `★0` · `Python` · `MIT` · `2027-01-01` · `#llms-txt` `#robots-txt` `#cli`
 - [Everlasting AI Crawler &amp; llms.txt Readiness Inspector](https://tools.cuhuuhoang.com/ai-crawler-readiness) — Live edge auditor for robots.txt AI-crawler access (GPTBot, ClaudeBot, PerplexityBot), llmstxt.org validation, and HTML-to-Markdown token bloat. — `2027-01-01` · `#llms-txt` `#robots-txt` `#ai-crawlers`
 - [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) — Query sessions and conversions by traffic source from GA4 data connected to an Improvado workspace. The hosted MCP uses OAuth and requires an Improvado account. — `2027-01-01` · `#ga4` `#web-analytics` `#mcp`
 - [CiteGuild](https://citeguild.com/) — Finds relevant articles across sitemap-indexed sites for writing agents via MCP or REST API, and suggests links within and across sites for published articles. Editors choose what to publish. Hosted access has a waitlist; self-hostable. — `★1` · `Python` · `MIT` · [GitHub](https://github.com/LVTD-LLC/citeguild) · `2026-12-31` · `#mcp` `#internal-linking` `#content`
-- [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) — Free web tool that scores one page out of 100 across 31 on-page and technical SEO checks, including titles, headings, structured data, robots.txt and page weight. Lists fixes in plain English and gives a shareable report. No signup. — `Proprietary` · `2026-12-29` · `#seo` `#audit` `#on-page-seo`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Technical SEO & Site Audits (52)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (41)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (11)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (12)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (7)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (11)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
+[Technical SEO & Site Audits (52)](#technical-seo-site-audits) · [GEO, AEO & AI Search Optimization (42)](#geo-aeo-ai-search-optimization) · [Keyword Research & Content SEO (11)](#keyword-research-content-seo) · [Rank Tracking & Web Analytics (12)](#rank-tracking-web-analytics) · [Backlinks, Digital PR & Citations (7)](#backlinks-digital-pr-citations) · [Programmatic SEO & Scrapers (2)](#programmatic-seo-scrapers) · [Open-Source SEO Tools & CLIs (11)](#open-source-seo-tools-clis) · [Other SEO & Growth Tools (13)](#other-seo-growth-tools)
 
 ---
 
@@ -152,6 +152,7 @@
 - [crawlseo](https://github.com/crawlseo/crawlseo) — Open-source, self-hosted SEO dashboard. Search Console and Bing, site crawler and audit, Core Web Vitals, alerts and a read-only MCP server for Claude. Multiple sites, MIT. — `★746` · `TypeScript` · `MIT` · `#backlinks` `#bing-webmaster-tools` `#core-web-vitals`
 - [Seo Promt Master](https://github.com/umutxyp/Seo-Promt-Master) — Open-source SEO &amp; GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini &amp; Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps,... — `★609` · `JavaScript` · `MIT` · `#ai-agents` `#ai-crawlers` `#ai-search`
 - [beyondseo](https://github.com/beyondtahir/beyondseo) — Your AI SEO house. Audit your website, write useful content, compare competitors and plan backlinks inside your AI assistant. Free and open source. — `★311` · `+15 ★/7d` · `Python` · `MIT` · `#aeo` `#agent-skills` `#ai-agents`
+- [EntitySignal llms.txt Validator](https://github.com/torkild-alstad/entitysignal-llms-txt-validator) — Zero-dependency MIT Python CLI and GitHub Action validating /llms.txt, RFC 9309 AI crawler rules, non-JS H1/CSR/JSON-LD, plus starter templates. — `★0` · `Python` · `MIT` · `#llms-txt` `#robots-txt` `#geo`
 - [AI Visibility Tracker](https://ai-visibility.richexplorer.com/) — Desktop app for Mac and Windows that measures brand mentions and citations in ChatGPT, Claude, Gemini, Perplexity and Grok through provider APIs with your own keys, with a daily scoreboard and PDF or CSV reports. — `#aeo` `#geo` `#ai-search`
 - [Everlasting AI Crawler &amp; llms.txt Readiness Inspector](https://tools.cuhuuhoang.com/ai-crawler-readiness) — Live edge auditor for robots.txt AI-crawler access (GPTBot, ClaudeBot, PerplexityBot), llmstxt.org validation, and HTML-to-Markdown token bloat. — `#llms-txt` `#robots-txt` `#ai-crawlers`
 - [Fenn.sh](https://fenn.sh/) — AI search visibility tool that audits how AI answer engines see a website, tracks prompts across AI assistants and suggests fixes, with changes queued for a person to approve. — `#aeo` `#geo` `#ai-search`
@@ -301,4 +302,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **149** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-01_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **150** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2027-01-02_
