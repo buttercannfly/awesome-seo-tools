@@ -1,0 +1,18 @@
+{
+  "name": "EntitySignal llms.txt Validator",
+  "url": "https://github.com/torkild-alstad/entitysignal-llms-txt-validator",
+  "description": "Zero-dependency MIT Python CLI and GitHub Action validating /llms.txt, RFC 9309 AI crawler rules, non-JS H1/CSR/JSON-LD, plus starter templates.",
+  "category": "geo-ai-search",
+  "tags": [
+    "llms-txt",
+    "robots-txt",
+    "geo",
+    "json-ld",
+    "github-action"
+  ],
+  "github": "https://github.com/torkild-alstad/entitysignal-llms-txt-validator",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}
