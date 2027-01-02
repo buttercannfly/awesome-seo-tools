@@ -111,7 +111,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
     }
   ],
-  "entry_count": 150,
+  "entry_count": 151,
   "updated_at": "2027-01-02",
   "entries": [
     {
@@ -3129,6 +3129,30 @@
       "added_at": "2026-12-31",
       "pushed_at": "2026-12-31",
       "stars": 1,
+      "language": "Python"
+    },
+    {
+      "slug": "ai-search-visibility-llms-txt-audit-cli",
+      "name": "AI Search Visibility & llms.txt Audit CLI",
+      "url": "https://github.com/WooodHead/ai-search-visibility-and-llms-txt-audit-cli",
+      "description": "Zero-dependency MIT Python 3 CLIs to audit AI crawler robots.txt rules, llms.txt, sitemaps, and JSON-LD structured data, plus generate llms.txt files.",
+      "category": "geo-ai-search",
+      "tags": [
+        "llms-txt",
+        "robots-txt",
+        "geo",
+        "json-ld",
+        "python-cli"
+      ],
+      "github": "https://github.com/WooodHead/ai-search-visibility-and-llms-txt-audit-cli",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "WooodHead",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2027-01-02",
+      "pushed_at": "2027-01-02",
+      "stars": 0,
       "language": "Python"
     },
     {

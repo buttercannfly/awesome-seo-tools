@@ -25,7 +25,7 @@ technical-seo-audits, geo-ai-search, keyword-content-seo, rank-tracking-analytic
 - Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/submit.schema.json
-- Complete JSON Index (150 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json
+- Complete JSON Index (151 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/entries/_template.json
 
 ## Related Directories
@@ -33,7 +33,7 @@ technical-seo-audits, geo-ai-search, keyword-content-seo, rank-tracking-analytic
 - https://github.com/buttercannfly/awesome-ai-tools — AI SaaS, Indie Apps, Media, Automation & Growth Tools
 - https://github.com/buttercannfly/awesome-chrome-extensions — AI Browser Copilots, DevTools, Productivity & Privacy Chrome Extensions
 
-## Top Active Entries (60 / 150)
+## Top Active Entries (60 / 151)
 - [EntitySignal llms.txt Validator](https://github.com/torkild-alstad/entitysignal-llms-txt-validator) [★0] (geo-ai-search): Zero-dependency MIT Python CLI and GitHub Action validating /llms.txt, RFC 9309 AI crawler rules, non-JS H1/CSR/JSON-LD, plus starter templates.
 - [marketingskills](https://github.com/coreyhaines31/marketingskills) [★67.1k] (keyword-content-seo): Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 - [Umami](https://github.com/umami-software/umami) [★40.9k] (rank-tracking-analytics): Simple, fast, privacy-focused open-source web analytics platform serving as a lightweight Google Analytics alternative.
@@ -95,4 +95,4 @@ technical-seo-audits, geo-ai-search, keyword-content-seo, rank-tracking-analytic
 - [Aimeos Typo3](https://github.com/aimeos/aimeos-typo3) [★1.6k] (technical-seo-audits): TYPO3 e-commerce extension for ultra fast online shops, scalable marketplaces, complex B2B applications and #gigacommerce
 - [Geo Optimizer Skill](https://github.com/Auriti-Labs/geo-optimizer-skill) [★1.5k] (geo-ai-search): Open-source GEO engine by Auriti Labs, behind GeoReady (geoready.dev): audits how ready a site is for AI answer engines (crawler access, structured data, content, discovery) and samples citations. CLI, Python, MCP.
 
-_(Showing top 60 of 150 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json for the complete catalog.)_
+_(Showing top 60 of 151 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json for the complete catalog.)_
